@@ -1,1343 +1,1743 @@
 {
- "since": "2026-11-25",
- "events": 9,
- "decks": 78,
- "winning_decks": 25,
+ "since": "2026-12-07",
+ "events": 8,
+ "decks": 94,
+ "winning_decks": 31,
  "cards": {
-  "OP18-084": {
-   "name": "Saint Gunko",
+  "OP01-016": {
+   "name": "Nami",
+   "decks": 12,
+   "copies": 44,
+   "winning_decks": 5,
+   "share": 12.8,
+   "avg_copies": 3.7
+  },
+  "EB04-002": {
+   "name": "Jewelry Bonney",
+   "decks": 9,
+   "copies": 31,
+   "winning_decks": 5,
+   "share": 9.6,
+   "avg_copies": 3.4
+  },
+  "EB05-033": {
+   "name": "Nico Robin",
    "decks": 4,
    "copies": 16,
-   "winning_decks": 1,
-   "share": 5.1,
+   "winning_decks": 2,
+   "share": 4.3,
    "avg_copies": 4.0
   },
-  "OP18-085": {
-   "name": "Cerberus",
+  "ST21-003": {
+   "name": "Sanji",
    "decks": 4,
-   "copies": 16,
-   "winning_decks": 1,
-   "share": 5.1,
-   "avg_copies": 4.0
-  },
-  "EB05-034": {
-   "name": "Sugar",
-   "decks": 1,
-   "copies": 2,
-   "winning_decks": 1,
-   "share": 1.3,
+   "copies": 8,
+   "winning_decks": 2,
+   "share": 4.3,
    "avg_copies": 2.0
   },
-  "EB05-047": {
-   "name": "Ripley",
-   "decks": 4,
-   "copies": 13,
-   "winning_decks": 1,
-   "share": 5.1,
+  "ST18-001": {
+   "name": "Uso-Hachi",
+   "decks": 5,
+   "copies": 16,
+   "winning_decks": 2,
+   "share": 5.3,
    "avg_copies": 3.2
   },
-  "OP18-064": {
-   "name": "Saint Killingham",
-   "decks": 7,
-   "copies": 21,
-   "winning_decks": 3,
-   "share": 9.0,
-   "avg_copies": 3.0
+  "OP17-074": {
+   "name": "Yamato",
+   "decks": 11,
+   "copies": 42,
+   "winning_decks": 5,
+   "share": 11.7,
+   "avg_copies": 3.8
   },
-  "OP18-083": {
-   "name": "Saint Killingham",
+  "OP05-067": {
+   "name": "Zoro-Juurou",
+   "decks": 4,
+   "copies": 10,
+   "winning_decks": 2,
+   "share": 4.3,
+   "avg_copies": 2.5
+  },
+  "EB01-061": {
+   "name": "Mr.2.Bon.Kurei(Bentham)",
+   "decks": 4,
+   "copies": 15,
+   "winning_decks": 2,
+   "share": 4.3,
+   "avg_copies": 3.8
+  },
+  "EB04-007": {
+   "name": "Roronoa Zoro",
+   "decks": 12,
+   "copies": 35,
+   "winning_decks": 2,
+   "share": 12.8,
+   "avg_copies": 2.9
+  },
+  "P-107": {
+   "name": "Gol.D.Roger",
+   "decks": 5,
+   "copies": 13,
+   "winning_decks": 2,
+   "share": 5.3,
+   "avg_copies": 2.6
+  },
+  "OP05-119": {
+   "name": "Monkey.D.Luffy",
    "decks": 4,
    "copies": 16,
-   "winning_decks": 1,
-   "share": 5.1,
+   "winning_decks": 2,
+   "share": 4.3,
    "avg_copies": 4.0
-  },
-  "OP18-088": {
-   "name": "Saint Sommers",
-   "decks": 4,
-   "copies": 14,
-   "winning_decks": 1,
-   "share": 5.1,
-   "avg_copies": 3.5
-  },
-  "OP13-091": {
-   "name": "St. Marcus Mars",
-   "decks": 1,
-   "copies": 1,
-   "winning_decks": 1,
-   "share": 1.3,
-   "avg_copies": 1.0
-  },
-  "OP18-119": {
-   "name": "Saint Shamrock",
-   "decks": 4,
-   "copies": 16,
-   "winning_decks": 1,
-   "share": 5.1,
-   "avg_copies": 4.0
-  },
-  "OP18-093": {
-   "name": "Sleeptids",
-   "decks": 4,
-   "copies": 21,
-   "winning_decks": 1,
-   "share": 5.1,
-   "avg_copies": 5.2
-  },
-  "OP18-065": {
-   "name": "Saint Gunko",
-   "decks": 4,
-   "copies": 12,
-   "winning_decks": 1,
-   "share": 5.1,
-   "avg_copies": 3.0
   },
   "OP15-078": {
    "name": "Mamaragan",
-   "decks": 17,
-   "copies": 64,
-   "winning_decks": 8,
-   "share": 21.8,
+   "decks": 19,
+   "copies": 72,
+   "winning_decks": 9,
+   "share": 20.2,
    "avg_copies": 3.8
-  },
-  "OP18-095": {
-   "name": "I'm Late, I'm Very Late!!",
-   "decks": 3,
-   "copies": 11,
-   "winning_decks": 1,
-   "share": 3.8,
-   "avg_copies": 3.7
-  },
-  "OP18-096": {
-   "name": "I'll Make the Call",
-   "decks": 4,
-   "copies": 16,
-   "winning_decks": 1,
-   "share": 5.1,
-   "avg_copies": 4.0
-  },
-  "OP18-097": {
-   "name": "Abyss Pentagram",
-   "decks": 4,
-   "copies": 16,
-   "winning_decks": 1,
-   "share": 5.1,
-   "avg_copies": 4.0
-  },
-  "EB02-017": {
-   "name": "Nami",
-   "decks": 12,
-   "copies": 46,
-   "winning_decks": 5,
-   "share": 15.4,
-   "avg_copies": 3.8
-  },
-  "OP18-070": {
-   "name": "Tom",
-   "decks": 4,
-   "copies": 9,
-   "winning_decks": 2,
-   "share": 5.1,
-   "avg_copies": 2.2
-  },
-  "OP18-061": {
-   "name": "Iceburg",
-   "decks": 5,
-   "copies": 20,
-   "winning_decks": 2,
-   "share": 6.4,
-   "avg_copies": 4.0
-  },
-  "OP08-067": {
-   "name": "Charlotte Pudding",
-   "decks": 1,
-   "copies": 4,
-   "winning_decks": 1,
-   "share": 1.3,
-   "avg_copies": 4.0
-  },
-  "OP18-031": {
-   "name": "Nico Robin",
-   "decks": 14,
-   "copies": 49,
-   "winning_decks": 5,
-   "share": 17.9,
-   "avg_copies": 3.5
-  },
-  "OP18-072": {
-   "name": "The Franky Family",
-   "decks": 4,
-   "copies": 14,
-   "winning_decks": 2,
-   "share": 5.1,
-   "avg_copies": 3.5
-  },
-  "OP18-034": {
-   "name": "Franky",
-   "decks": 9,
-   "copies": 31,
-   "winning_decks": 3,
-   "share": 11.5,
-   "avg_copies": 3.4
-  },
-  "OP18-118": {
-   "name": "Monkey.D.Luffy",
-   "decks": 10,
-   "copies": 36,
-   "winning_decks": 2,
-   "share": 12.8,
-   "avg_copies": 3.6
-  },
-  "OP17-022": {
-   "name": "Shanks",
-   "decks": 6,
-   "copies": 19,
-   "winning_decks": 3,
-   "share": 7.7,
-   "avg_copies": 3.2
   },
   "OP09-078": {
    "name": "Gum-Gum Giant",
+   "decks": 13,
+   "copies": 43,
+   "winning_decks": 5,
+   "share": 13.8,
+   "avg_copies": 3.3
+  },
+  "ST31-005": {
+   "name": "Thousand Sunny",
+   "decks": 10,
+   "copies": 39,
+   "winning_decks": 5,
+   "share": 10.6,
+   "avg_copies": 3.9
+  },
+  "EB02-017": {
+   "name": "Nami",
+   "decks": 16,
+   "copies": 63,
+   "winning_decks": 6,
+   "share": 17.0,
+   "avg_copies": 3.9
+  },
+  "OP15-009": {
+   "name": "Koby",
+   "decks": 6,
+   "copies": 19,
+   "winning_decks": 3,
+   "share": 6.4,
+   "avg_copies": 3.2
+  },
+  "OP12-015": {
+   "name": "Monkey.D.Luffy",
+   "decks": 5,
+   "copies": 20,
+   "winning_decks": 3,
+   "share": 5.3,
+   "avg_copies": 4.0
+  },
+  "ST30-012": {
+   "name": "Monkey.D.Luffy",
+   "decks": 5,
+   "copies": 18,
+   "winning_decks": 3,
+   "share": 5.3,
+   "avg_copies": 3.6
+  },
+  "ST21-014": {
+   "name": "Monkey.D.Luffy",
+   "decks": 5,
+   "copies": 20,
+   "winning_decks": 3,
+   "share": 5.3,
+   "avg_copies": 4.0
+  },
+  "ST31-001": {
+   "name": "Sanji",
+   "decks": 5,
+   "copies": 20,
+   "winning_decks": 3,
+   "share": 5.3,
+   "avg_copies": 4.0
+  },
+  "OP04-016": {
+   "name": "Bad Manners Kick Course",
+   "decks": 10,
+   "copies": 23,
+   "winning_decks": 3,
+   "share": 10.6,
+   "avg_copies": 2.3
+  },
+  "OP17-017": {
+   "name": "Ga Ha Ha Ha!!",
+   "decks": 6,
+   "copies": 22,
+   "winning_decks": 3,
+   "share": 6.4,
+   "avg_copies": 3.7
+  },
+  "OP18-038": {
+   "name": "Shoot Down That Flag.",
+   "decks": 11,
+   "copies": 35,
+   "winning_decks": 5,
+   "share": 11.7,
+   "avg_copies": 3.2
+  },
+  "OP12-037": {
+   "name": "Demon Aura Nine Sword Style Asura Blades Drawn Dead Man's Game",
+   "decks": 9,
+   "copies": 17,
+   "winning_decks": 4,
+   "share": 9.6,
+   "avg_copies": 1.9
+  },
+  "OP13-040": {
+   "name": "I Know You're Strong... So I'll Go All Out from the Very Start!!!",
+   "decks": 6,
+   "copies": 14,
+   "winning_decks": 3,
+   "share": 6.4,
+   "avg_copies": 2.3
+  },
+  "OP06-017": {
+   "name": "Meteor-Strike of Love",
+   "decks": 1,
+   "copies": 1,
+   "winning_decks": 1,
+   "share": 1.1,
+   "avg_copies": 1.0
+  },
+  "ST31-004": {
+   "name": "Monkey.D.Luffy",
+   "decks": 1,
+   "copies": 1,
+   "winning_decks": 1,
+   "share": 1.1,
+   "avg_copies": 1.0
+  },
+  "OP08-051": {
+   "name": "Buckin",
    "decks": 12,
    "copies": 44,
    "winning_decks": 5,
-   "share": 15.4,
+   "share": 12.8,
    "avg_copies": 3.7
   },
-  "OP18-075": {
-   "name": "Thousand Sunny",
-   "decks": 5,
-   "copies": 20,
-   "winning_decks": 2,
-   "share": 6.4,
+  "OP17-045": {
+   "name": "Kyo",
+   "decks": 12,
+   "copies": 48,
+   "winning_decks": 5,
+   "share": 12.8,
    "avg_copies": 4.0
   },
-  "OP18-076": {
-   "name": "Shark Submerge 3",
-   "decks": 5,
-   "copies": 20,
-   "winning_decks": 2,
-   "share": 6.4,
-   "avg_copies": 4.0
-  },
-  "OP18-077": {
-   "name": "White Hobby Horse 1",
-   "decks": 5,
-   "copies": 18,
-   "winning_decks": 2,
-   "share": 6.4,
-   "avg_copies": 3.6
-  },
-  "OP18-078": {
-   "name": "Mini-Merry",
-   "decks": 6,
-   "copies": 22,
-   "winning_decks": 2,
-   "share": 7.7,
-   "avg_copies": 3.7
-  },
-  "OP12-071": {
-   "name": "Charlotte Pudding",
-   "decks": 7,
-   "copies": 28,
-   "winning_decks": 3,
-   "share": 9.0,
-   "avg_copies": 4.0
-  },
-  "OP15-061": {
-   "name": "Ohm",
-   "decks": 7,
-   "copies": 28,
-   "winning_decks": 3,
-   "share": 9.0,
-   "avg_copies": 4.0
-  },
-  "OP15-067": {
-   "name": "Shura",
-   "decks": 7,
-   "copies": 28,
-   "winning_decks": 3,
-   "share": 9.0,
-   "avg_copies": 4.0
-  },
-  "OP15-066": {
-   "name": "Satori",
-   "decks": 7,
-   "copies": 24,
-   "winning_decks": 3,
-   "share": 9.0,
-   "avg_copies": 3.4
-  },
-  "OP15-071": {
-   "name": "Holly",
-   "decks": 1,
-   "copies": 3,
-   "winning_decks": 1,
-   "share": 1.3,
-   "avg_copies": 3.0
-  },
-  "ST10-010": {
-   "name": "Trafalgar Law",
-   "decks": 8,
-   "copies": 21,
-   "winning_decks": 3,
-   "share": 10.3,
-   "avg_copies": 2.6
-  },
-  "OP09-072": {
-   "name": "Franky",
-   "decks": 5,
-   "copies": 8,
-   "winning_decks": 2,
-   "share": 6.4,
-   "avg_copies": 1.6
-  },
-  "OP10-067": {
-   "name": "Senor Pink",
-   "decks": 7,
-   "copies": 13,
-   "winning_decks": 3,
-   "share": 9.0,
-   "avg_copies": 1.9
-  },
-  "OP15-118": {
-   "name": "Enel",
-   "decks": 7,
-   "copies": 28,
-   "winning_decks": 3,
-   "share": 9.0,
-   "avg_copies": 4.0
-  },
-  "OP15-075": {
-   "name": "El Thor",
-   "decks": 7,
-   "copies": 28,
-   "winning_decks": 3,
-   "share": 9.0,
-   "avg_copies": 4.0
-  },
-  "OP15-076": {
-   "name": "Lightning Beast Kiten",
-   "decks": 7,
-   "copies": 28,
-   "winning_decks": 3,
-   "share": 9.0,
-   "avg_copies": 4.0
-  },
-  "OP15-077": {
-   "name": "Lightning Dragon",
-   "decks": 9,
-   "copies": 34,
-   "winning_decks": 3,
-   "share": 11.5,
+  "OP17-052": {
+   "name": "Don Marlon",
+   "decks": 12,
+   "copies": 46,
+   "winning_decks": 5,
+   "share": 12.8,
    "avg_copies": 3.8
   },
-  "OP15-074": {
-   "name": "Varie",
-   "decks": 7,
-   "copies": 22,
-   "winning_decks": 3,
-   "share": 9.0,
-   "avg_copies": 3.1
+  "OP17-054": {
+   "name": "Miss Buckingham Stussy",
+   "decks": 17,
+   "copies": 57,
+   "winning_decks": 7,
+   "share": 18.1,
+   "avg_copies": 3.4
   },
-  "OP13-076": {
-   "name": "Divine Departure",
-   "decks": 7,
-   "copies": 8,
-   "winning_decks": 3,
-   "share": 9.0,
-   "avg_copies": 1.1
+  "OP17-046": {
+   "name": "Gloriosa",
+   "decks": 12,
+   "copies": 48,
+   "winning_decks": 5,
+   "share": 12.8,
+   "avg_copies": 4.0
   },
-  "OP05-077": {
-   "name": "Gamma Knife",
-   "decks": 7,
-   "copies": 18,
+  "OP17-042": {
+   "name": "Kaido",
+   "decks": 12,
+   "copies": 33,
+   "winning_decks": 5,
+   "share": 12.8,
+   "avg_copies": 2.8
+  },
+  "OP17-044": {
+   "name": "Captain John",
+   "decks": 10,
+   "copies": 23,
    "winning_decks": 3,
-   "share": 9.0,
-   "avg_copies": 2.6
+   "share": 10.6,
+   "avg_copies": 2.3
+  },
+  "OP17-049": {
+   "name": "Charlotte Linlin",
+   "decks": 12,
+   "copies": 48,
+   "winning_decks": 5,
+   "share": 12.8,
+   "avg_copies": 4.0
+  },
+  "OP17-040": {
+   "name": "Edward.Newgate",
+   "decks": 12,
+   "copies": 48,
+   "winning_decks": 5,
+   "share": 12.8,
+   "avg_copies": 4.0
+  },
+  "OP17-048": {
+   "name": "Shiki",
+   "decks": 12,
+   "copies": 48,
+   "winning_decks": 5,
+   "share": 12.8,
+   "avg_copies": 4.0
+  },
+  "OP17-118": {
+   "name": "Rocks.D.Xebec",
+   "decks": 12,
+   "copies": 48,
+   "winning_decks": 5,
+   "share": 12.8,
+   "avg_copies": 4.0
+  },
+  "OP17-055": {
+   "name": "There's No Authority in the World That Lasts Forever!!!",
+   "decks": 12,
+   "copies": 48,
+   "winning_decks": 5,
+   "share": 12.8,
+   "avg_copies": 4.0
+  },
+  "OP17-056": {
+   "name": "Rocks Pirates",
+   "decks": 12,
+   "copies": 48,
+   "winning_decks": 5,
+   "share": 12.8,
+   "avg_copies": 4.0
   },
   "OP09-056": {
    "name": "Mr.3(Galdino)",
-   "decks": 11,
-   "copies": 44,
-   "winning_decks": 3,
-   "share": 14.1,
-   "avg_copies": 4.0
+   "decks": 20,
+   "copies": 67,
+   "winning_decks": 8,
+   "share": 21.3,
+   "avg_copies": 3.4
   },
   "OP18-047": {
    "name": "Mr.1(Daz.Bonez)",
-   "decks": 7,
-   "copies": 15,
-   "winning_decks": 2,
-   "share": 9.0,
-   "avg_copies": 2.1
+   "decks": 13,
+   "copies": 33,
+   "winning_decks": 6,
+   "share": 13.8,
+   "avg_copies": 2.5
   },
   "OP18-051": {
    "name": "Mr.4 & Miss.MerryChristmas",
-   "decks": 7,
-   "copies": 17,
-   "winning_decks": 2,
-   "share": 9.0,
-   "avg_copies": 2.4
+   "decks": 14,
+   "copies": 38,
+   "winning_decks": 6,
+   "share": 14.9,
+   "avg_copies": 2.7
   },
-  "ST25-002": {
-   "name": "Cabaji",
-   "decks": 10,
-   "copies": 39,
-   "winning_decks": 3,
-   "share": 12.8,
-   "avg_copies": 3.9
+  "ST25-004": {
+   "name": "Buggy",
+   "decks": 3,
+   "copies": 10,
+   "winning_decks": 2,
+   "share": 3.2,
+   "avg_copies": 3.3
   },
   "ST25-005": {
    "name": "Mohji",
-   "decks": 10,
+   "decks": 12,
    "copies": 40,
-   "winning_decks": 3,
+   "winning_decks": 6,
    "share": 12.8,
-   "avg_copies": 4.0
+   "avg_copies": 3.3
   },
   "OP16-056": {
    "name": "Mr.3(Galdino)",
-   "decks": 13,
-   "copies": 47,
-   "winning_decks": 3,
-   "share": 16.7,
-   "avg_copies": 3.6
-  },
-  "ST25-001": {
-   "name": "Alvida",
-   "decks": 8,
-   "copies": 20,
-   "winning_decks": 3,
-   "share": 10.3,
-   "avg_copies": 2.5
+   "decks": 27,
+   "copies": 79,
+   "winning_decks": 9,
+   "share": 28.7,
+   "avg_copies": 2.9
   },
   "OP09-048": {
    "name": "Dracule Mihawk",
-   "decks": 10,
-   "copies": 40,
-   "winning_decks": 3,
+   "decks": 12,
+   "copies": 48,
+   "winning_decks": 6,
    "share": 12.8,
    "avg_copies": 4.0
+  },
+  "OP16-051": {
+   "name": "Mohji & Cabaji",
+   "decks": 3,
+   "copies": 7,
+   "winning_decks": 2,
+   "share": 3.2,
+   "avg_copies": 2.3
   },
   "OP12-049": {
    "name": "Buggy",
-   "decks": 6,
-   "copies": 14,
+   "decks": 5,
+   "copies": 10,
    "winning_decks": 2,
-   "share": 7.7,
-   "avg_copies": 2.3
-  },
-  "P-084": {
-   "name": "Buggy",
-   "decks": 6,
-   "copies": 8,
-   "winning_decks": 2,
-   "share": 7.7,
-   "avg_copies": 1.3
+   "share": 5.3,
+   "avg_copies": 2.0
   },
   "ST25-003": {
    "name": "Crocodile & Mihawk",
-   "decks": 10,
-   "copies": 40,
-   "winning_decks": 3,
+   "decks": 12,
+   "copies": 47,
+   "winning_decks": 6,
    "share": 12.8,
-   "avg_copies": 4.0
+   "avg_copies": 3.9
   },
   "EB05-021": {
    "name": "Alvida",
-   "decks": 10,
-   "copies": 40,
-   "winning_decks": 3,
+   "decks": 12,
+   "copies": 48,
+   "winning_decks": 6,
    "share": 12.8,
    "avg_copies": 4.0
   },
   "OP09-051": {
    "name": "Buggy",
-   "decks": 10,
-   "copies": 40,
-   "winning_decks": 3,
+   "decks": 12,
+   "copies": 38,
+   "winning_decks": 6,
    "share": 12.8,
-   "avg_copies": 4.0
+   "avg_copies": 3.2
   },
   "OP18-059": {
    "name": "I Pray For Your Success.",
-   "decks": 3,
-   "copies": 7,
-   "winning_decks": 2,
-   "share": 3.8,
-   "avg_copies": 2.3
+   "decks": 21,
+   "copies": 73,
+   "winning_decks": 8,
+   "share": 22.3,
+   "avg_copies": 3.5
   },
   "OP09-057": {
    "name": "Cross Guild",
-   "decks": 10,
-   "copies": 39,
+   "decks": 12,
+   "copies": 48,
+   "winning_decks": 6,
+   "share": 12.8,
+   "avg_copies": 4.0
+  },
+  "OP09-060": {
+   "name": "Emptee Bluffs Island",
+   "decks": 4,
+   "copies": 15,
+   "winning_decks": 2,
+   "share": 4.3,
+   "avg_copies": 3.8
+  },
+  "OP14-013": {
+   "name": "Monkey.D.Luffy",
+   "decks": 4,
+   "copies": 16,
+   "winning_decks": 2,
+   "share": 4.3,
+   "avg_copies": 4.0
+  },
+  "OP14-004": {
+   "name": "Cavendish",
+   "decks": 4,
+   "copies": 16,
+   "winning_decks": 2,
+   "share": 4.3,
+   "avg_copies": 4.0
+  },
+  "OP14-011": {
+   "name": "Bartolomeo",
+   "decks": 3,
+   "copies": 7,
+   "winning_decks": 1,
+   "share": 3.2,
+   "avg_copies": 2.3
+  },
+  "OP18-011": {
+   "name": "Nefeltari Vivi",
+   "decks": 3,
+   "copies": 11,
+   "winning_decks": 2,
+   "share": 3.2,
+   "avg_copies": 3.7
+  },
+  "OP14-002": {
+   "name": "Urouge",
+   "decks": 4,
+   "copies": 16,
+   "winning_decks": 2,
+   "share": 4.3,
+   "avg_copies": 4.0
+  },
+  "OP17-016": {
+   "name": "Rakuyo",
+   "decks": 3,
+   "copies": 8,
+   "winning_decks": 1,
+   "share": 3.2,
+   "avg_copies": 2.7
+  },
+  "OP07-005": {
+   "name": "Carina",
+   "decks": 2,
+   "copies": 3,
+   "winning_decks": 1,
+   "share": 2.1,
+   "avg_copies": 1.5
+  },
+  "PRB02-003": {
+   "name": "Lucky.Roux",
+   "decks": 4,
+   "copies": 16,
+   "winning_decks": 2,
+   "share": 4.3,
+   "avg_copies": 4.0
+  },
+  "EB05-001": {
+   "name": "Jewelry Bonney",
+   "decks": 4,
+   "copies": 16,
+   "winning_decks": 2,
+   "share": 4.3,
+   "avg_copies": 4.0
+  },
+  "OP14-007": {
+   "name": "Jewelry Bonney",
+   "decks": 4,
+   "copies": 10,
+   "winning_decks": 2,
+   "share": 4.3,
+   "avg_copies": 2.5
+  },
+  "ST37-007": {
+   "name": "Monkey.D.Luffy",
+   "decks": 6,
+   "copies": 15,
+   "winning_decks": 1,
+   "share": 6.4,
+   "avg_copies": 2.5
+  },
+  "OP14-009": {
+   "name": "Trafalgar Law",
+   "decks": 4,
+   "copies": 12,
+   "winning_decks": 2,
+   "share": 4.3,
+   "avg_copies": 3.0
+  },
+  "OP17-005": {
+   "name": "Edward.Newgate",
+   "decks": 5,
+   "copies": 16,
+   "winning_decks": 2,
+   "share": 5.3,
+   "avg_copies": 3.2
+  },
+  "OP14-019": {
+   "name": "I Have a Plan to Take Down One of the Four Emperors!!",
+   "decks": 4,
+   "copies": 16,
+   "winning_decks": 2,
+   "share": 4.3,
+   "avg_copies": 4.0
+  },
+  "OP05-082": {
+   "name": "Shirahoshi",
+   "decks": 11,
+   "copies": 41,
+   "winning_decks": 3,
+   "share": 11.7,
+   "avg_copies": 3.7
+  },
+  "OP14-087": {
+   "name": "Miss.Valentine(Mikita)",
+   "decks": 11,
+   "copies": 43,
+   "winning_decks": 3,
+   "share": 11.7,
+   "avg_copies": 3.9
+  },
+  "OP15-090": {
+   "name": "Perona",
+   "decks": 3,
+   "copies": 10,
+   "winning_decks": 2,
+   "share": 3.2,
+   "avg_copies": 3.3
+  },
+  "OP17-095": {
+   "name": "Roronoa Zoro",
+   "decks": 16,
+   "copies": 64,
+   "winning_decks": 2,
+   "share": 17.0,
+   "avg_copies": 4.0
+  },
+  "OP14-091": {
+   "name": "Mr.2.Bon.Kurei(Bentham)",
+   "decks": 11,
+   "copies": 44,
+   "winning_decks": 3,
+   "share": 11.7,
+   "avg_copies": 4.0
+  },
+  "EB01-027": {
+   "name": "Mr.1(Daz.Bonez)",
+   "decks": 11,
+   "copies": 43,
+   "winning_decks": 3,
+   "share": 11.7,
+   "avg_copies": 3.9
+  },
+  "OP18-050": {
+   "name": "Mr.3 & Miss.Goldenweek",
+   "decks": 12,
+   "copies": 19,
    "winning_decks": 3,
    "share": 12.8,
-   "avg_copies": 3.9
-  },
-  "OP16-058": {
-   "name": "The Prisoners Are Rioting!!",
-   "decks": 5,
-   "copies": 8,
-   "winning_decks": 2,
-   "share": 6.4,
    "avg_copies": 1.6
   },
-  "OP01-016": {
-   "name": "Nami",
-   "decks": 13,
-   "copies": 52,
-   "winning_decks": 6,
-   "share": 16.7,
-   "avg_copies": 4.0
-  },
-  "EB04-002": {
-   "name": "Jewelry Bonney",
-   "decks": 7,
-   "copies": 25,
-   "winning_decks": 4,
-   "share": 9.0,
-   "avg_copies": 3.6
-  },
-  "EB05-033": {
-   "name": "Nico Robin",
-   "decks": 7,
-   "copies": 28,
-   "winning_decks": 3,
-   "share": 9.0,
-   "avg_copies": 4.0
-  },
-  "ST21-003": {
-   "name": "Sanji",
+  "ST38-008": {
+   "name": "Mr.0(Crocodile)",
    "decks": 11,
-   "copies": 23,
-   "winning_decks": 4,
-   "share": 14.1,
-   "avg_copies": 2.1
-  },
-  "OP17-074": {
-   "name": "Yamato",
-   "decks": 8,
-   "copies": 32,
+   "copies": 41,
    "winning_decks": 3,
-   "share": 10.3,
-   "avg_copies": 4.0
+   "share": 11.7,
+   "avg_copies": 3.7
   },
-  "OP05-067": {
-   "name": "Zoro-Juurou",
-   "decks": 6,
-   "copies": 23,
+  "OP14-120": {
+   "name": "Crocodile",
+   "decks": 11,
+   "copies": 29,
    "winning_decks": 3,
-   "share": 7.7,
-   "avg_copies": 3.8
-  },
-  "ST18-001": {
-   "name": "Uso-Hachi",
-   "decks": 9,
-   "copies": 32,
-   "winning_decks": 3,
-   "share": 11.5,
-   "avg_copies": 3.6
-  },
-  "EB01-061": {
-   "name": "Mr.2.Bon.Kurei(Bentham)",
-   "decks": 9,
-   "copies": 35,
-   "winning_decks": 3,
-   "share": 11.5,
-   "avg_copies": 3.9
-  },
-  "EB04-007": {
-   "name": "Roronoa Zoro",
-   "decks": 12,
-   "copies": 46,
-   "winning_decks": 4,
-   "share": 15.4,
-   "avg_copies": 3.8
-  },
-  "P-107": {
-   "name": "Gol.D.Roger",
-   "decks": 8,
-   "copies": 21,
-   "winning_decks": 3,
-   "share": 10.3,
+   "share": 11.7,
    "avg_copies": 2.6
   },
-  "OP05-119": {
+  "OP18-046": {
+   "name": "Mr.0 & Ms. All Sunday",
+   "decks": 12,
+   "copies": 24,
+   "winning_decks": 3,
+   "share": 12.8,
+   "avg_copies": 2.0
+  },
+  "OP14-099": {
+   "name": "Disappointed?",
+   "decks": 11,
+   "copies": 44,
+   "winning_decks": 3,
+   "share": 11.7,
+   "avg_copies": 4.0
+  },
+  "OP14-096": {
+   "name": "Ground Death",
+   "decks": 11,
+   "copies": 33,
+   "winning_decks": 3,
+   "share": 11.7,
+   "avg_copies": 3.0
+  },
+  "ST38-016": {
+   "name": "Do You Realize Who I Am?!",
+   "decks": 7,
+   "copies": 12,
+   "winning_decks": 3,
+   "share": 7.4,
+   "avg_copies": 1.7
+  },
+  "EB01-050": {
+   "name": "...I Want to Live!!",
+   "decks": 1,
+   "copies": 1,
+   "winning_decks": 1,
+   "share": 1.1,
+   "avg_copies": 1.0
+  },
+  "OP12-071": {
+   "name": "Charlotte Pudding",
+   "decks": 2,
+   "copies": 8,
+   "winning_decks": 1,
+   "share": 2.1,
+   "avg_copies": 4.0
+  },
+  "OP15-061": {
+   "name": "Ohm",
+   "decks": 2,
+   "copies": 8,
+   "winning_decks": 1,
+   "share": 2.1,
+   "avg_copies": 4.0
+  },
+  "OP15-067": {
+   "name": "Shura",
+   "decks": 2,
+   "copies": 8,
+   "winning_decks": 1,
+   "share": 2.1,
+   "avg_copies": 4.0
+  },
+  "OP15-066": {
+   "name": "Satori",
+   "decks": 2,
+   "copies": 5,
+   "winning_decks": 1,
+   "share": 2.1,
+   "avg_copies": 2.5
+  },
+  "OP15-071": {
+   "name": "Holly",
+   "decks": 2,
+   "copies": 4,
+   "winning_decks": 1,
+   "share": 2.1,
+   "avg_copies": 2.0
+  },
+  "ST10-010": {
+   "name": "Trafalgar Law",
+   "decks": 2,
+   "copies": 5,
+   "winning_decks": 1,
+   "share": 2.1,
+   "avg_copies": 2.5
+  },
+  "OP09-072": {
+   "name": "Franky",
+   "decks": 2,
+   "copies": 3,
+   "winning_decks": 1,
+   "share": 2.1,
+   "avg_copies": 1.5
+  },
+  "OP10-067": {
+   "name": "Senor Pink",
+   "decks": 2,
+   "copies": 2,
+   "winning_decks": 1,
+   "share": 2.1,
+   "avg_copies": 1.0
+  },
+  "OP15-118": {
+   "name": "Enel",
+   "decks": 2,
+   "copies": 8,
+   "winning_decks": 1,
+   "share": 2.1,
+   "avg_copies": 4.0
+  },
+  "OP15-060": {
+   "name": "Enel",
+   "decks": 1,
+   "copies": 1,
+   "winning_decks": 1,
+   "share": 1.1,
+   "avg_copies": 1.0
+  },
+  "OP15-074": {
+   "name": "Varie",
+   "decks": 2,
+   "copies": 7,
+   "winning_decks": 1,
+   "share": 2.1,
+   "avg_copies": 3.5
+  },
+  "OP15-075": {
+   "name": "El Thor",
+   "decks": 2,
+   "copies": 8,
+   "winning_decks": 1,
+   "share": 2.1,
+   "avg_copies": 4.0
+  },
+  "OP15-076": {
+   "name": "Lightning Beast Kiten",
+   "decks": 2,
+   "copies": 8,
+   "winning_decks": 1,
+   "share": 2.1,
+   "avg_copies": 4.0
+  },
+  "OP15-077": {
+   "name": "Lightning Dragon",
+   "decks": 2,
+   "copies": 8,
+   "winning_decks": 1,
+   "share": 2.1,
+   "avg_copies": 4.0
+  },
+  "OP05-077": {
+   "name": "Gamma Knife",
+   "decks": 8,
+   "copies": 22,
+   "winning_decks": 4,
+   "share": 8.5,
+   "avg_copies": 2.8
+  },
+  "OP15-069": {
+   "name": "Nola",
+   "decks": 3,
+   "copies": 6,
+   "winning_decks": 1,
+   "share": 3.2,
+   "avg_copies": 2.0
+  },
+  "OP18-061": {
+   "name": "Iceburg",
+   "decks": 9,
+   "copies": 36,
+   "winning_decks": 3,
+   "share": 9.6,
+   "avg_copies": 4.0
+  },
+  "PRB02-005": {
    "name": "Monkey.D.Luffy",
+   "decks": 8,
+   "copies": 27,
+   "winning_decks": 3,
+   "share": 8.5,
+   "avg_copies": 3.4
+  },
+  "OP18-031": {
+   "name": "Nico Robin",
+   "decks": 13,
+   "copies": 32,
+   "winning_decks": 5,
+   "share": 13.8,
+   "avg_copies": 2.5
+  },
+  "OP18-027": {
+   "name": "Zoro & Sogeking",
+   "decks": 10,
+   "copies": 36,
+   "winning_decks": 3,
+   "share": 10.6,
+   "avg_copies": 3.6
+  },
+  "EB02-035": {
+   "name": "Sanji & Pudding",
+   "decks": 7,
+   "copies": 23,
+   "winning_decks": 3,
+   "share": 7.4,
+   "avg_copies": 3.3
+  },
+  "OP18-072": {
+   "name": "The Franky Family",
+   "decks": 8,
+   "copies": 20,
+   "winning_decks": 3,
+   "share": 8.5,
+   "avg_copies": 2.5
+  },
+  "OP18-034": {
+   "name": "Franky",
+   "decks": 10,
+   "copies": 40,
+   "winning_decks": 3,
+   "share": 10.6,
+   "avg_copies": 4.0
+  },
+  "EB02-061": {
+   "name": "Monkey.D.Luffy",
+   "decks": 5,
+   "copies": 6,
+   "winning_decks": 2,
+   "share": 5.3,
+   "avg_copies": 1.2
+  },
+  "OP18-075": {
+   "name": "Thousand Sunny",
+   "decks": 9,
+   "copies": 33,
+   "winning_decks": 3,
+   "share": 9.6,
+   "avg_copies": 3.7
+  },
+  "OP18-076": {
+   "name": "Shark Submerge 3",
+   "decks": 9,
+   "copies": 36,
+   "winning_decks": 3,
+   "share": 9.6,
+   "avg_copies": 4.0
+  },
+  "OP18-078": {
+   "name": "Mini-Merry",
    "decks": 9,
    "copies": 29,
    "winning_decks": 3,
-   "share": 11.5,
+   "share": 9.6,
    "avg_copies": 3.2
   },
-  "ST31-005": {
-   "name": "Thousand Sunny",
-   "decks": 13,
-   "copies": 50,
-   "winning_decks": 6,
-   "share": 16.7,
-   "avg_copies": 3.8
+  "OP18-077": {
+   "name": "White Hobby Horse 1",
+   "decks": 8,
+   "copies": 22,
+   "winning_decks": 3,
+   "share": 8.5,
+   "avg_copies": 2.8
   },
-  "OP08-051": {
-   "name": "Buckin",
-   "decks": 12,
-   "copies": 36,
-   "winning_decks": 5,
-   "share": 15.4,
-   "avg_copies": 3.0
-  },
-  "OP17-050": {
-   "name": "Streusen",
-   "decks": 14,
-   "copies": 35,
-   "winning_decks": 6,
-   "share": 17.9,
-   "avg_copies": 2.5
-  },
-  "OP17-045": {
-   "name": "Kyo",
-   "decks": 13,
-   "copies": 52,
-   "winning_decks": 6,
-   "share": 16.7,
-   "avg_copies": 4.0
-  },
-  "OP17-054": {
-   "name": "Miss Buckingham Stussy",
-   "decks": 13,
-   "copies": 52,
-   "winning_decks": 6,
-   "share": 16.7,
-   "avg_copies": 4.0
-  },
-  "OP17-052": {
-   "name": "Don Marlon",
-   "decks": 13,
-   "copies": 47,
-   "winning_decks": 6,
-   "share": 16.7,
-   "avg_copies": 3.6
-  },
-  "OP17-046": {
-   "name": "Gloriosa",
-   "decks": 14,
-   "copies": 54,
-   "winning_decks": 6,
-   "share": 17.9,
-   "avg_copies": 3.9
-  },
-  "OP17-042": {
-   "name": "Kaido",
-   "decks": 13,
-   "copies": 32,
-   "winning_decks": 6,
-   "share": 16.7,
-   "avg_copies": 2.5
-  },
-  "OP17-044": {
-   "name": "Captain John",
-   "decks": 13,
-   "copies": 25,
-   "winning_decks": 6,
-   "share": 16.7,
-   "avg_copies": 1.9
-  },
-  "OP17-049": {
-   "name": "Charlotte Linlin",
-   "decks": 13,
-   "copies": 52,
-   "winning_decks": 6,
-   "share": 16.7,
-   "avg_copies": 4.0
-  },
-  "OP17-040": {
-   "name": "Edward.Newgate",
-   "decks": 13,
-   "copies": 52,
-   "winning_decks": 6,
-   "share": 16.7,
-   "avg_copies": 4.0
-  },
-  "OP17-048": {
-   "name": "Shiki",
-   "decks": 13,
-   "copies": 52,
-   "winning_decks": 6,
-   "share": 16.7,
-   "avg_copies": 4.0
-  },
-  "OP14-049": {
-   "name": "Jinbe",
-   "decks": 2,
-   "copies": 3,
-   "winning_decks": 2,
-   "share": 2.6,
-   "avg_copies": 1.5
-  },
-  "OP17-118": {
-   "name": "Rocks.D.Xebec",
-   "decks": 13,
-   "copies": 52,
-   "winning_decks": 6,
-   "share": 16.7,
-   "avg_copies": 4.0
-  },
-  "OP17-055": {
-   "name": "There's No Authority in the World That Lasts Forever!!!",
-   "decks": 13,
-   "copies": 52,
-   "winning_decks": 6,
-   "share": 16.7,
-   "avg_copies": 4.0
-  },
-  "OP17-056": {
-   "name": "Rocks Pirates",
-   "decks": 13,
-   "copies": 52,
-   "winning_decks": 6,
-   "share": 16.7,
-   "avg_copies": 4.0
-  },
-  "ST25-004": {
-   "name": "Buggy",
+  "OP17-041": {
+   "name": "Wang Zhi",
    "decks": 5,
-   "copies": 18,
+   "copies": 7,
    "winning_decks": 1,
-   "share": 6.4,
-   "avg_copies": 3.6
+   "share": 5.3,
+   "avg_copies": 1.4
   },
-  "OP16-051": {
-   "name": "Mohji & Cabaji",
-   "decks": 2,
-   "copies": 6,
-   "winning_decks": 1,
-   "share": 2.6,
-   "avg_copies": 3.0
-  },
-  "EB02-031": {
-   "name": "Hope",
-   "decks": 4,
+  "EB05-028": {
+   "name": "Boa Hancock",
+   "decks": 7,
    "copies": 9,
    "winning_decks": 1,
-   "share": 5.1,
-   "avg_copies": 2.2
+   "share": 7.4,
+   "avg_copies": 1.3
+  },
+  "OP18-054": {
+   "name": "Mr.8 & Ms. Monday",
+   "decks": 10,
+   "copies": 28,
+   "winning_decks": 2,
+   "share": 10.6,
+   "avg_copies": 2.8
+  },
+  "ST38-010": {
+   "name": "Mr.2.Bon.Kurei(Bentham)",
+   "decks": 4,
+   "copies": 5,
+   "winning_decks": 1,
+   "share": 4.3,
+   "avg_copies": 1.2
+  },
+  "OP14-086": {
+   "name": "Miss Doublefinger(Zala)",
+   "decks": 6,
+   "copies": 11,
+   "winning_decks": 2,
+   "share": 6.4,
+   "avg_copies": 1.8
+  },
+  "EB05-048": {
+   "name": "Hedgehog Stinger",
+   "decks": 5,
+   "copies": 8,
+   "winning_decks": 1,
+   "share": 5.3,
+   "avg_copies": 1.6
   },
   "OP09-106": {
    "name": "Nico Olvia",
-   "decks": 5,
-   "copies": 20,
+   "decks": 3,
+   "copies": 12,
    "winning_decks": 2,
-   "share": 6.4,
+   "share": 3.2,
    "avg_copies": 4.0
   },
   "OP13-113": {
    "name": "Lilith",
-   "decks": 6,
-   "copies": 20,
-   "winning_decks": 3,
-   "share": 7.7,
-   "avg_copies": 3.3
+   "decks": 3,
+   "copies": 11,
+   "winning_decks": 2,
+   "share": 3.2,
+   "avg_copies": 3.7
   },
   "EB05-050": {
    "name": "Atlas",
-   "decks": 5,
-   "copies": 16,
+   "decks": 4,
+   "copies": 14,
    "winning_decks": 2,
-   "share": 6.4,
-   "avg_copies": 3.2
+   "share": 4.3,
+   "avg_copies": 3.5
   },
   "EB05-057": {
    "name": "Nojiko",
-   "decks": 7,
-   "copies": 23,
+   "decks": 4,
+   "copies": 14,
    "winning_decks": 2,
-   "share": 9.0,
-   "avg_copies": 3.3
+   "share": 4.3,
+   "avg_copies": 3.5
   },
   "OP17-109": {
    "name": "Charlotte Pudding",
-   "decks": 11,
-   "copies": 43,
-   "winning_decks": 4,
-   "share": 14.1,
+   "decks": 13,
+   "copies": 51,
+   "winning_decks": 2,
+   "share": 13.8,
    "avg_copies": 3.9
   },
   "OP12-112": {
    "name": "Baby 5",
-   "decks": 6,
-   "copies": 19,
-   "winning_decks": 3,
-   "share": 7.7,
-   "avg_copies": 3.2
+   "decks": 7,
+   "copies": 22,
+   "winning_decks": 2,
+   "share": 7.4,
+   "avg_copies": 3.1
   },
   "EB05-052": {
    "name": "Gloriosa",
    "decks": 5,
-   "copies": 16,
+   "copies": 15,
    "winning_decks": 2,
-   "share": 6.4,
-   "avg_copies": 3.2
-  },
-  "EB04-018": {
-   "name": "Megalo",
-   "decks": 5,
-   "copies": 13,
-   "winning_decks": 2,
-   "share": 6.4,
-   "avg_copies": 2.6
+   "share": 5.3,
+   "avg_copies": 3.0
   },
   "EB05-055": {
    "name": "Nami",
-   "decks": 5,
-   "copies": 20,
+   "decks": 4,
+   "copies": 16,
    "winning_decks": 2,
-   "share": 6.4,
+   "share": 4.3,
    "avg_copies": 4.0
   },
   "EB04-058": {
    "name": "Borsalino",
-   "decks": 10,
-   "copies": 31,
-   "winning_decks": 4,
-   "share": 12.8,
-   "avg_copies": 3.1
-  },
-  "OP17-114": {
-   "name": "Sweet 3 Generals",
-   "decks": 7,
-   "copies": 22,
-   "winning_decks": 3,
-   "share": 9.0,
-   "avg_copies": 3.1
+   "decks": 9,
+   "copies": 25,
+   "winning_decks": 2,
+   "share": 9.6,
+   "avg_copies": 2.8
   },
   "EB05-016": {
    "name": "Nico Robin",
-   "decks": 5,
+   "decks": 4,
+   "copies": 15,
+   "winning_decks": 2,
+   "share": 4.3,
+   "avg_copies": 3.8
+  },
+  "OP17-114": {
+   "name": "Sweet 3 Generals",
+   "decks": 9,
+   "copies": 29,
+   "winning_decks": 2,
+   "share": 9.6,
+   "avg_copies": 3.2
+  },
+  "OP17-022": {
+   "name": "Shanks",
+   "decks": 6,
    "copies": 17,
    "winning_decks": 2,
    "share": 6.4,
-   "avg_copies": 3.4
+   "avg_copies": 2.8
   },
-  "OP13-031": {
-   "name": "Trafalgar Law",
+  "OP14-118": {
+   "name": "You'll Frighten Me... \u2661",
    "decks": 5,
+   "copies": 14,
+   "winning_decks": 2,
+   "share": 5.3,
+   "avg_copies": 2.8
+  },
+  "OP17-050": {
+   "name": "Streusen",
+   "decks": 8,
+   "copies": 23,
+   "winning_decks": 5,
+   "share": 8.5,
+   "avg_copies": 2.9
+  },
+  "ST25-002": {
+   "name": "Cabaji",
+   "decks": 11,
+   "copies": 38,
+   "winning_decks": 5,
+   "share": 11.7,
+   "avg_copies": 3.5
+  },
+  "OP10-045": {
+   "name": "Cavendish",
+   "decks": 4,
+   "copies": 11,
+   "winning_decks": 3,
+   "share": 4.3,
+   "avg_copies": 2.8
+  },
+  "OP16-058": {
+   "name": "The Prisoners Are Rioting!!",
+   "decks": 7,
    "copies": 11,
    "winning_decks": 2,
+   "share": 7.4,
+   "avg_copies": 1.6
+  },
+  "OP15-032": {
+   "name": "Brook",
+   "decks": 4,
+   "copies": 7,
+   "winning_decks": 1,
+   "share": 4.3,
+   "avg_copies": 1.8
+  },
+  "EB02-021": {
+   "name": "Gum-Gum Giant Pistol",
+   "decks": 2,
+   "copies": 3,
+   "winning_decks": 1,
+   "share": 2.1,
+   "avg_copies": 1.5
+  },
+  "OP14-010": {
+   "name": "Basil Hawkins",
+   "decks": 3,
+   "copies": 8,
+   "winning_decks": 1,
+   "share": 3.2,
+   "avg_copies": 2.7
+  },
+  "EB05-006": {
+   "name": "Miss Buckingham Stussy",
+   "decks": 5,
+   "copies": 14,
+   "winning_decks": 1,
+   "share": 5.3,
+   "avg_copies": 2.8
+  },
+  "OP14-014": {
+   "name": "Eustass\"Captain\"Kid",
+   "decks": 3,
+   "copies": 7,
+   "winning_decks": 1,
+   "share": 3.2,
+   "avg_copies": 2.3
+  },
+  "OP18-084": {
+   "name": "Saint Gunko",
+   "decks": 7,
+   "copies": 28,
+   "winning_decks": 4,
+   "share": 7.4,
+   "avg_copies": 4.0
+  },
+  "OP18-085": {
+   "name": "Cerberus",
+   "decks": 6,
+   "copies": 24,
+   "winning_decks": 3,
    "share": 6.4,
-   "avg_copies": 2.2
+   "avg_copies": 4.0
+  },
+  "OP18-083": {
+   "name": "Saint Killingham",
+   "decks": 7,
+   "copies": 28,
+   "winning_decks": 4,
+   "share": 7.4,
+   "avg_copies": 4.0
+  },
+  "OP18-064": {
+   "name": "Saint Killingham",
+   "decks": 6,
+   "copies": 22,
+   "winning_decks": 3,
+   "share": 6.4,
+   "avg_copies": 3.7
+  },
+  "OP18-088": {
+   "name": "Saint Sommers",
+   "decks": 7,
+   "copies": 20,
+   "winning_decks": 4,
+   "share": 7.4,
+   "avg_copies": 2.9
+  },
+  "OP13-091": {
+   "name": "St. Marcus Mars",
+   "decks": 4,
+   "copies": 7,
+   "winning_decks": 3,
+   "share": 4.3,
+   "avg_copies": 1.8
+  },
+  "OP18-119": {
+   "name": "Saint Shamrock",
+   "decks": 6,
+   "copies": 24,
+   "winning_decks": 3,
+   "share": 6.4,
+   "avg_copies": 4.0
+  },
+  "OP18-093": {
+   "name": "Sleeptids",
+   "decks": 7,
+   "copies": 34,
+   "winning_decks": 4,
+   "share": 7.4,
+   "avg_copies": 4.9
+  },
+  "OP18-065": {
+   "name": "Saint Gunko",
+   "decks": 6,
+   "copies": 9,
+   "winning_decks": 3,
+   "share": 6.4,
+   "avg_copies": 1.5
+  },
+  "OP14-069": {
+   "name": "Donquixote Doflamingo",
+   "decks": 3,
+   "copies": 3,
+   "winning_decks": 2,
+   "share": 3.2,
+   "avg_copies": 1.0
+  },
+  "OP18-096": {
+   "name": "I'll Make the Call",
+   "decks": 7,
+   "copies": 23,
+   "winning_decks": 4,
+   "share": 7.4,
+   "avg_copies": 3.3
+  },
+  "OP18-095": {
+   "name": "I'm Late, I'm Very Late!!",
+   "decks": 4,
+   "copies": 12,
+   "winning_decks": 3,
+   "share": 4.3,
+   "avg_copies": 3.0
+  },
+  "OP18-097": {
+   "name": "Abyss Pentagram",
+   "decks": 6,
+   "copies": 23,
+   "winning_decks": 3,
+   "share": 6.4,
+   "avg_copies": 3.8
+  },
+  "EB04-018": {
+   "name": "Megalo",
+   "decks": 3,
+   "copies": 7,
+   "winning_decks": 1,
+   "share": 3.2,
+   "avg_copies": 2.3
+  },
+  "OP14-108": {
+   "name": "Silvers Rayleigh",
+   "decks": 3,
+   "copies": 8,
+   "winning_decks": 1,
+   "share": 3.2,
+   "avg_copies": 2.7
+  },
+  "ST25-001": {
+   "name": "Alvida",
+   "decks": 3,
+   "copies": 7,
+   "winning_decks": 2,
+   "share": 3.2,
+   "avg_copies": 2.3
+  },
+  "OP06-018": {
+   "name": "Gum-Gum King Kong Gatling",
+   "decks": 2,
+   "copies": 3,
+   "winning_decks": 1,
+   "share": 2.1,
+   "avg_copies": 1.5
+  },
+  "EB03-010": {
+   "name": "Monet",
+   "decks": 1,
+   "copies": 2,
+   "winning_decks": 0,
+   "share": 1.1,
+   "avg_copies": 2.0
+  },
+  "OP07-076": {
+   "name": "Slow-Slow Beam Sword",
+   "decks": 1,
+   "copies": 1,
+   "winning_decks": 0,
+   "share": 1.1,
+   "avg_copies": 1.0
+  },
+  "OP13-083": {
+   "name": "St. Jaygarcia Saturn",
+   "decks": 1,
+   "copies": 4,
+   "winning_decks": 1,
+   "share": 1.1,
+   "avg_copies": 4.0
+  },
+  "OP13-089": {
+   "name": "St. Topman Warcury",
+   "decks": 2,
+   "copies": 5,
+   "winning_decks": 1,
+   "share": 2.1,
+   "avg_copies": 2.5
+  },
+  "OP13-080": {
+   "name": "St. Ethanbaron V. Nusjuro",
+   "decks": 1,
+   "copies": 4,
+   "winning_decks": 1,
+   "share": 1.1,
+   "avg_copies": 4.0
+  },
+  "OP13-084": {
+   "name": "St. Shepherd Ju Peter",
+   "decks": 1,
+   "copies": 4,
+   "winning_decks": 1,
+   "share": 1.1,
+   "avg_copies": 4.0
+  },
+  "OP13-082": {
+   "name": "Five Elders",
+   "decks": 1,
+   "copies": 4,
+   "winning_decks": 1,
+   "share": 1.1,
+   "avg_copies": 4.0
+  },
+  "OP13-096": {
+   "name": "The Five Elders Are at Your Service!!!",
+   "decks": 2,
+   "copies": 6,
+   "winning_decks": 1,
+   "share": 2.1,
+   "avg_copies": 3.0
+  },
+  "OP13-098": {
+   "name": "Never Existed... in the First Place...",
+   "decks": 1,
+   "copies": 1,
+   "winning_decks": 1,
+   "share": 1.1,
+   "avg_copies": 1.0
+  },
+  "OP13-099": {
+   "name": "The Empty Throne",
+   "decks": 1,
+   "copies": 1,
+   "winning_decks": 1,
+   "share": 1.1,
+   "avg_copies": 1.0
+  },
+  "OP18-105": {
+   "name": "Spandam",
+   "decks": 6,
+   "copies": 24,
+   "winning_decks": 0,
+   "share": 6.4,
+   "avg_copies": 4.0
+  },
+  "EB05-051": {
+   "name": "Ahiru",
+   "decks": 4,
+   "copies": 11,
+   "winning_decks": 0,
+   "share": 4.3,
+   "avg_copies": 2.8
+  },
+  "OP18-100": {
+   "name": "Kalifa",
+   "decks": 6,
+   "copies": 24,
+   "winning_decks": 0,
+   "share": 6.4,
+   "avg_copies": 4.0
+  },
+  "OP18-103": {
+   "name": "Jabra",
+   "decks": 6,
+   "copies": 21,
+   "winning_decks": 0,
+   "share": 6.4,
+   "avg_copies": 3.5
+  },
+  "OP18-099": {
+   "name": "Kaku",
+   "decks": 6,
+   "copies": 24,
+   "winning_decks": 0,
+   "share": 6.4,
+   "avg_copies": 4.0
+  },
+  "OP18-098": {
+   "name": "Onigumo",
+   "decks": 3,
+   "copies": 3,
+   "winning_decks": 0,
+   "share": 3.2,
+   "avg_copies": 1.0
+  },
+  "OP18-104": {
+   "name": "Strawberry",
+   "decks": 4,
+   "copies": 4,
+   "winning_decks": 0,
+   "share": 4.3,
+   "avg_copies": 1.0
+  },
+  "OP18-106": {
+   "name": "Doberman",
+   "decks": 4,
+   "copies": 4,
+   "winning_decks": 0,
+   "share": 4.3,
+   "avg_copies": 1.0
+  },
+  "OP18-111": {
+   "name": "Momonga",
+   "decks": 4,
+   "copies": 4,
+   "winning_decks": 0,
+   "share": 4.3,
+   "avg_copies": 1.0
+  },
+  "OP18-112": {
+   "name": "Yamakaji",
+   "decks": 5,
+   "copies": 5,
+   "winning_decks": 0,
+   "share": 5.3,
+   "avg_copies": 1.0
+  },
+  "OP16-119": {
+   "name": "Marshall.D.Teach",
+   "decks": 7,
+   "copies": 26,
+   "winning_decks": 0,
+   "share": 7.4,
+   "avg_copies": 3.7
+  },
+  "OP18-113": {
+   "name": "Rob Lucci",
+   "decks": 6,
+   "copies": 23,
+   "winning_decks": 0,
+   "share": 6.4,
+   "avg_copies": 3.8
   },
   "OP17-112": {
    "name": "Charlotte Linlin",
    "decks": 5,
    "copies": 9,
-   "winning_decks": 2,
-   "share": 6.4,
+   "winning_decks": 0,
+   "share": 5.3,
    "avg_copies": 1.8
-  },
-  "OP14-118": {
-   "name": "You'll Frighten Me... \u2661",
-   "decks": 5,
-   "copies": 17,
-   "winning_decks": 3,
-   "share": 6.4,
-   "avg_copies": 3.4
-  },
-  "EB05-028": {
-   "name": "Boa Hancock",
-   "decks": 15,
-   "copies": 22,
-   "winning_decks": 3,
-   "share": 19.2,
-   "avg_copies": 1.5
-  },
-  "ST18-004": {
-   "name": "Zoro-Juurou",
-   "decks": 5,
-   "copies": 19,
-   "winning_decks": 1,
-   "share": 6.4,
-   "avg_copies": 3.8
-  },
-  "OP18-066": {
-   "name": "Zambai",
-   "decks": 3,
-   "copies": 11,
-   "winning_decks": 1,
-   "share": 3.8,
-   "avg_copies": 3.7
-  },
-  "EB02-061": {
-   "name": "Monkey.D.Luffy",
-   "decks": 4,
-   "copies": 6,
-   "winning_decks": 1,
-   "share": 5.1,
-   "avg_copies": 1.5
-  },
-  "EB02-021": {
-   "name": "Gum-Gum Giant Pistol",
-   "decks": 3,
-   "copies": 4,
-   "winning_decks": 2,
-   "share": 3.8,
-   "avg_copies": 1.3
-  },
-  "EB05-061": {
-   "name": "Nami",
-   "decks": 2,
-   "copies": 3,
-   "winning_decks": 1,
-   "share": 2.6,
-   "avg_copies": 1.5
-  },
-  "OP12-015": {
-   "name": "Monkey.D.Luffy",
-   "decks": 2,
-   "copies": 8,
-   "winning_decks": 2,
-   "share": 2.6,
-   "avg_copies": 4.0
-  },
-  "ST30-012": {
-   "name": "Monkey.D.Luffy",
-   "decks": 2,
-   "copies": 5,
-   "winning_decks": 2,
-   "share": 2.6,
-   "avg_copies": 2.5
-  },
-  "ST21-014": {
-   "name": "Monkey.D.Luffy",
-   "decks": 2,
-   "copies": 8,
-   "winning_decks": 2,
-   "share": 2.6,
-   "avg_copies": 4.0
-  },
-  "ST31-001": {
-   "name": "Sanji",
-   "decks": 2,
-   "copies": 8,
-   "winning_decks": 2,
-   "share": 2.6,
-   "avg_copies": 4.0
-  },
-  "OP18-027": {
-   "name": "Zoro & Sogeking",
-   "decks": 7,
-   "copies": 20,
-   "winning_decks": 3,
-   "share": 9.0,
-   "avg_copies": 2.9
-  },
-  "OP04-016": {
-   "name": "Bad Manners Kick Course",
-   "decks": 3,
-   "copies": 8,
-   "winning_decks": 2,
-   "share": 3.8,
-   "avg_copies": 2.7
-  },
-  "OP17-017": {
-   "name": "Ga Ha Ha Ha!!",
-   "decks": 4,
-   "copies": 14,
-   "winning_decks": 2,
-   "share": 5.1,
-   "avg_copies": 3.5
-  },
-  "OP18-038": {
-   "name": "Shoot Down That Flag.",
-   "decks": 8,
-   "copies": 28,
-   "winning_decks": 2,
-   "share": 10.3,
-   "avg_copies": 3.5
-  },
-  "OP12-037": {
-   "name": "Demon Aura Nine Sword Style Asura Blades Drawn Dead Man's Game",
-   "decks": 9,
-   "copies": 15,
-   "winning_decks": 3,
-   "share": 11.5,
-   "avg_copies": 1.7
-  },
-  "OP13-040": {
-   "name": "I Know You're Strong... So I'll Go All Out from the Very Start!!!",
-   "decks": 2,
-   "copies": 3,
-   "winning_decks": 2,
-   "share": 2.6,
-   "avg_copies": 1.5
-  },
-  "ST21-017": {
-   "name": "Gum-Gum Mole Pistol",
-   "decks": 2,
-   "copies": 2,
-   "winning_decks": 1,
-   "share": 2.6,
-   "avg_copies": 1.0
-  },
-  "OP18-026": {
-   "name": "Sanji",
-   "decks": 7,
-   "copies": 26,
-   "winning_decks": 1,
-   "share": 9.0,
-   "avg_copies": 3.7
-  },
-  "OP14-031": {
-   "name": "Nami",
-   "decks": 3,
-   "copies": 12,
-   "winning_decks": 1,
-   "share": 3.8,
-   "avg_copies": 4.0
-  },
-  "OP14-022": {
-   "name": "Usopp",
-   "decks": 1,
-   "copies": 2,
-   "winning_decks": 1,
-   "share": 1.3,
-   "avg_copies": 2.0
-  },
-  "OP13-027": {
-   "name": "Sanji",
-   "decks": 4,
-   "copies": 16,
-   "winning_decks": 1,
-   "share": 5.1,
-   "avg_copies": 4.0
-  },
-  "OP15-032": {
-   "name": "Brook",
-   "decks": 4,
-   "copies": 5,
-   "winning_decks": 1,
-   "share": 5.1,
-   "avg_copies": 1.2
-  },
-  "OP05-038": {
-   "name": "Charlestone",
-   "decks": 4,
-   "copies": 16,
-   "winning_decks": 1,
-   "share": 5.1,
-   "avg_copies": 4.0
-  },
-  "OP09-004": {
-   "name": "Shanks",
-   "decks": 1,
-   "copies": 1,
-   "winning_decks": 1,
-   "share": 1.3,
-   "avg_copies": 1.0
-  },
-  "OP09-118": {
-   "name": "Gol.D.Roger",
-   "decks": 3,
-   "copies": 3,
-   "winning_decks": 1,
-   "share": 3.8,
-   "avg_copies": 1.0
-  },
-  "OP07-076": {
-   "name": "Slow-Slow Beam Sword",
-   "decks": 2,
-   "copies": 2,
-   "winning_decks": 1,
-   "share": 2.6,
-   "avg_copies": 1.0
-  },
-  "OP06-106": {
-   "name": "Kouzuki Hiyori",
-   "decks": 1,
-   "copies": 2,
-   "winning_decks": 1,
-   "share": 1.3,
-   "avg_copies": 2.0
-  },
-  "OP14-114": {
-   "name": "Ran",
-   "decks": 1,
-   "copies": 4,
-   "winning_decks": 1,
-   "share": 1.3,
-   "avg_copies": 4.0
-  },
-  "OP15-113": {
-   "name": "Roronoa Zoro",
-   "decks": 1,
-   "copies": 4,
-   "winning_decks": 1,
-   "share": 1.3,
-   "avg_copies": 4.0
-  },
-  "OP16-113": {
-   "name": "Boa Marigold",
-   "decks": 1,
-   "copies": 4,
-   "winning_decks": 1,
-   "share": 1.3,
-   "avg_copies": 4.0
-  },
-  "OP11-054": {
-   "name": "Nami",
-   "decks": 3,
-   "copies": 8,
-   "winning_decks": 1,
-   "share": 3.8,
-   "avg_copies": 2.7
-  },
-  "OP14-105": {
-   "name": "Gorgon Sisters",
-   "decks": 1,
-   "copies": 4,
-   "winning_decks": 1,
-   "share": 1.3,
-   "avg_copies": 4.0
-  },
-  "OP14-107": {
-   "name": "Shakuyaku",
-   "decks": 1,
-   "copies": 4,
-   "winning_decks": 1,
-   "share": 1.3,
-   "avg_copies": 4.0
-  },
-  "OP12-119": {
-   "name": "Bartholomew Kuma",
-   "decks": 1,
-   "copies": 2,
-   "winning_decks": 1,
-   "share": 1.3,
-   "avg_copies": 2.0
-  },
-  "OP14-104": {
-   "name": "Gecko Moria",
-   "decks": 2,
-   "copies": 8,
-   "winning_decks": 1,
-   "share": 2.6,
-   "avg_copies": 4.0
-  },
-  "OP14-112": {
-   "name": "Boa Hancock",
-   "decks": 1,
-   "copies": 4,
-   "winning_decks": 1,
-   "share": 1.3,
-   "avg_copies": 4.0
-  },
-  "OP06-115": {
-   "name": "You're the One Who Should Disappear.",
-   "decks": 2,
-   "copies": 4,
-   "winning_decks": 1,
-   "share": 2.6,
-   "avg_copies": 2.0
-  },
-  "OP07-057": {
-   "name": "Perfume Femur",
-   "decks": 1,
-   "copies": 1,
-   "winning_decks": 1,
-   "share": 1.3,
-   "avg_copies": 1.0
-  },
-  "OP18-105": {
-   "name": "Spandam",
-   "decks": 2,
-   "copies": 8,
-   "winning_decks": 0,
-   "share": 2.6,
-   "avg_copies": 4.0
-  },
-  "OP18-110": {
-   "name": "Blueno",
-   "decks": 2,
-   "copies": 8,
-   "winning_decks": 0,
-   "share": 2.6,
-   "avg_copies": 4.0
-  },
-  "OP18-109": {
-   "name": "Fukurou",
-   "decks": 2,
-   "copies": 8,
-   "winning_decks": 0,
-   "share": 2.6,
-   "avg_copies": 4.0
-  },
-  "OP18-100": {
-   "name": "Kalifa",
-   "decks": 2,
-   "copies": 8,
-   "winning_decks": 0,
-   "share": 2.6,
-   "avg_copies": 4.0
-  },
-  "OP18-103": {
-   "name": "Jabra",
-   "decks": 2,
-   "copies": 8,
-   "winning_decks": 0,
-   "share": 2.6,
-   "avg_copies": 4.0
-  },
-  "OP18-099": {
-   "name": "Kaku",
-   "decks": 1,
-   "copies": 4,
-   "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 4.0
-  },
-  "OP16-119": {
-   "name": "Marshall.D.Teach",
-   "decks": 5,
-   "copies": 19,
-   "winning_decks": 1,
-   "share": 6.4,
-   "avg_copies": 3.8
-  },
-  "OP18-113": {
-   "name": "Rob Lucci",
-   "decks": 2,
-   "copies": 8,
-   "winning_decks": 0,
-   "share": 2.6,
-   "avg_copies": 4.0
-  },
-  "OP07-085": {
-   "name": "Stussy",
-   "decks": 1,
-   "copies": 2,
-   "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 2.0
   },
   "OP18-116": {
    "name": "Iron Body Empty Tree",
-   "decks": 2,
-   "copies": 7,
+   "decks": 6,
+   "copies": 20,
    "winning_decks": 0,
-   "share": 2.6,
-   "avg_copies": 3.5
-  },
-  "OP14-096": {
-   "name": "Ground Death",
-   "decks": 1,
-   "copies": 1,
-   "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 1.0
-  },
-  "ST33-004": {
-   "name": "Borsalino",
-   "decks": 3,
-   "copies": 10,
-   "winning_decks": 0,
-   "share": 3.8,
+   "share": 6.4,
    "avg_copies": 3.3
   },
-  "OP06-058": {
-   "name": "Gravity Blade Raging Tiger",
-   "decks": 3,
-   "copies": 7,
+  "OP18-117": {
+   "name": "Buster Call",
+   "decks": 5,
+   "copies": 9,
    "winning_decks": 0,
-   "share": 3.8,
-   "avg_copies": 2.3
+   "share": 5.3,
+   "avg_copies": 1.8
   },
-  "OP09-060": {
-   "name": "Emptee Bluffs Island",
-   "decks": 3,
-   "copies": 6,
+  "OP09-089": {
+   "name": "Stronger",
+   "decks": 1,
+   "copies": 4,
    "winning_decks": 0,
-   "share": 3.8,
-   "avg_copies": 2.0
+   "share": 1.1,
+   "avg_copies": 4.0
   },
   "OP09-095": {
    "name": "Laffitte",
    "decks": 1,
    "copies": 4,
-   "winning_decks": 1,
-   "share": 1.3,
+   "winning_decks": 0,
+   "share": 1.1,
    "avg_copies": 4.0
   },
-  "OP16-103": {
+  "OP11-083": {
+   "name": "Caribou",
+   "decks": 1,
+   "copies": 4,
+   "winning_decks": 0,
+   "share": 1.1,
+   "avg_copies": 4.0
+  },
+  "OP09-088": {
+   "name": "Shiryu",
+   "decks": 1,
+   "copies": 3,
+   "winning_decks": 0,
+   "share": 1.1,
+   "avg_copies": 3.0
+  },
+  "OP09-086": {
+   "name": "Jesus Burgess",
+   "decks": 1,
+   "copies": 4,
+   "winning_decks": 0,
+   "share": 1.1,
+   "avg_copies": 4.0
+  },
+  "OP18-080": {
    "name": "Van Augur",
    "decks": 1,
    "copies": 4,
-   "winning_decks": 1,
-   "share": 1.3,
+   "winning_decks": 0,
+   "share": 1.1,
    "avg_copies": 4.0
   },
-  "OP16-110": {
-   "name": "Vasco Shot",
+  "EB05-046": {
+   "name": "Yamato",
+   "decks": 4,
+   "copies": 9,
+   "winning_decks": 0,
+   "share": 4.3,
+   "avg_copies": 2.2
+  },
+  "OP10-082": {
+   "name": "Kuzan",
    "decks": 1,
    "copies": 4,
-   "winning_decks": 1,
-   "share": 1.3,
+   "winning_decks": 0,
+   "share": 1.1,
    "avg_copies": 4.0
   },
-  "OP16-104": {
+  "OP09-084": {
    "name": "Catarina Devon",
    "decks": 1,
-   "copies": 4,
-   "winning_decks": 1,
-   "share": 1.3,
-   "avg_copies": 4.0
+   "copies": 2,
+   "winning_decks": 0,
+   "share": 1.1,
+   "avg_copies": 2.0
   },
-  "OP16-108": {
-   "name": "Shiryu",
+  "ST27-003": {
+   "name": "Kuzan",
    "decks": 1,
-   "copies": 4,
-   "winning_decks": 1,
-   "share": 1.3,
-   "avg_copies": 4.0
+   "copies": 3,
+   "winning_decks": 0,
+   "share": 1.1,
+   "avg_copies": 3.0
   },
   "OP09-093": {
    "name": "Marshall.D.Teach",
    "decks": 1,
    "copies": 4,
-   "winning_decks": 1,
-   "share": 1.3,
+   "winning_decks": 0,
+   "share": 1.1,
    "avg_copies": 4.0
   },
-  "OP16-115": {
-   "name": "Black Vortex",
+  "OP09-096": {
+   "name": "My Era...Begins!!",
    "decks": 1,
-   "copies": 2,
-   "winning_decks": 1,
-   "share": 1.3,
-   "avg_copies": 2.0
+   "copies": 4,
+   "winning_decks": 0,
+   "share": 1.1,
+   "avg_copies": 4.0
   },
-  "OP16-116": {
-   "name": "Zehahahahaha!",
+  "OP09-098": {
+   "name": "Black Hole",
    "decks": 1,
    "copies": 3,
-   "winning_decks": 1,
-   "share": 1.3,
+   "winning_decks": 0,
+   "share": 1.1,
    "avg_copies": 3.0
   },
-  "OP17-041": {
-   "name": "Wang Zhi",
-   "decks": 3,
-   "copies": 5,
+  "OP09-099": {
+   "name": "Fullalead",
+   "decks": 1,
+   "copies": 4,
    "winning_decks": 0,
-   "share": 3.8,
-   "avg_copies": 1.7
+   "share": 1.1,
+   "avg_copies": 4.0
   },
-  "OP13-012": {
-   "name": "Nefeltari Vivi",
+  "PRB02-008": {
+   "name": "Marco",
+   "decks": 2,
+   "copies": 6,
+   "winning_decks": 1,
+   "share": 2.1,
+   "avg_copies": 3.0
+  },
+  "ST33-004": {
+   "name": "Borsalino",
+   "decks": 2,
+   "copies": 4,
+   "winning_decks": 1,
+   "share": 2.1,
+   "avg_copies": 2.0
+  },
+  "P-084": {
+   "name": "Buggy",
+   "decks": 1,
+   "copies": 1,
+   "winning_decks": 1,
+   "share": 1.1,
+   "avg_copies": 1.0
+  },
+  "OP15-035": {
+   "name": "Laboon",
+   "decks": 3,
+   "copies": 6,
+   "winning_decks": 0,
+   "share": 3.2,
+   "avg_copies": 2.0
+  },
+  "EB02-030": {
+   "name": "And That's When Somebody Makes Fun of Their Friend's Dream!!!!",
+   "decks": 2,
+   "copies": 2,
+   "winning_decks": 0,
+   "share": 2.1,
+   "avg_copies": 1.0
+  },
+  "EB05-056": {
+   "name": "Nico Olvia",
+   "decks": 1,
+   "copies": 4,
+   "winning_decks": 0,
+   "share": 1.1,
+   "avg_copies": 4.0
+  },
+  "OP17-116": {
+   "name": "Fulgora",
+   "decks": 1,
+   "copies": 2,
+   "winning_decks": 0,
+   "share": 1.1,
+   "avg_copies": 2.0
+  },
+  "OP06-041": {
+   "name": "The Ark Noah",
+   "decks": 1,
+   "copies": 2,
+   "winning_decks": 0,
+   "share": 1.1,
+   "avg_copies": 2.0
+  },
+  "OP08-050": {
+   "name": "Namule",
+   "decks": 1,
+   "copies": 2,
+   "winning_decks": 0,
+   "share": 1.1,
+   "avg_copies": 2.0
+  },
+  "ST37-013": {
+   "name": "Nefeltari Vivi & Karoo",
+   "decks": 2,
+   "copies": 6,
+   "winning_decks": 0,
+   "share": 2.1,
+   "avg_copies": 3.0
+  },
+  "OP14-114": {
+   "name": "Ran",
    "decks": 2,
    "copies": 8,
    "winning_decks": 0,
-   "share": 2.6,
+   "share": 2.1,
+   "avg_copies": 4.0
+  },
+  "OP15-113": {
+   "name": "Roronoa Zoro",
+   "decks": 3,
+   "copies": 11,
+   "winning_decks": 0,
+   "share": 3.2,
+   "avg_copies": 3.7
+  },
+  "OP16-113": {
+   "name": "Boa Marigold",
+   "decks": 2,
+   "copies": 8,
+   "winning_decks": 0,
+   "share": 2.1,
+   "avg_copies": 4.0
+  },
+  "OP14-105": {
+   "name": "Gorgon Sisters",
+   "decks": 2,
+   "copies": 8,
+   "winning_decks": 0,
+   "share": 2.1,
+   "avg_copies": 4.0
+  },
+  "OP14-107": {
+   "name": "Shakuyaku",
+   "decks": 2,
+   "copies": 8,
+   "winning_decks": 0,
+   "share": 2.1,
+   "avg_copies": 4.0
+  },
+  "OP14-104": {
+   "name": "Gecko Moria",
+   "decks": 3,
+   "copies": 10,
+   "winning_decks": 0,
+   "share": 3.2,
+   "avg_copies": 3.3
+  },
+  "OP14-112": {
+   "name": "Boa Hancock",
+   "decks": 2,
+   "copies": 8,
+   "winning_decks": 0,
+   "share": 2.1,
+   "avg_copies": 4.0
+  },
+  "OP07-057": {
+   "name": "Perfume Femur",
+   "decks": 1,
+   "copies": 1,
+   "winning_decks": 0,
+   "share": 1.1,
+   "avg_copies": 1.0
+  },
+  "OP16-117": {
+   "name": "Black Hole",
+   "decks": 2,
+   "copies": 3,
+   "winning_decks": 0,
+   "share": 2.1,
+   "avg_copies": 1.5
+  },
+  "OP06-058": {
+   "name": "Gravity Blade Raging Tiger",
+   "decks": 1,
+   "copies": 2,
+   "winning_decks": 0,
+   "share": 1.1,
+   "avg_copies": 2.0
+  },
+  "ST38-012": {
+   "name": "Mr.4(Babe)",
+   "decks": 1,
+   "copies": 1,
+   "winning_decks": 0,
+   "share": 1.1,
+   "avg_copies": 1.0
+  },
+  "OP13-012": {
+   "name": "Nefeltari Vivi",
+   "decks": 1,
+   "copies": 4,
+   "winning_decks": 0,
+   "share": 1.1,
    "avg_copies": 4.0
   },
   "OP18-015": {
@@ -1345,1039 +1745,783 @@
    "decks": 1,
    "copies": 4,
    "winning_decks": 0,
-   "share": 1.3,
+   "share": 1.1,
    "avg_copies": 4.0
   },
-  "OP18-011": {
-   "name": "Nefeltari Vivi",
-   "decks": 2,
-   "copies": 8,
-   "winning_decks": 0,
-   "share": 2.6,
-   "avg_copies": 4.0
-  },
-  "OP08-007": {
-   "name": "Tony Tony.Chopper",
+  "ST37-005": {
+   "name": "Nami",
    "decks": 1,
    "copies": 4,
    "winning_decks": 0,
-   "share": 1.3,
+   "share": 1.1,
    "avg_copies": 4.0
   },
-  "OP18-004": {
-   "name": "Karoo",
-   "decks": 2,
-   "copies": 8,
-   "winning_decks": 0,
-   "share": 2.6,
-   "avg_copies": 4.0
-  },
-  "OP15-013": {
-   "name": "Pincers",
+  "ST37-009": {
+   "name": "Igaram",
    "decks": 1,
    "copies": 4,
    "winning_decks": 0,
-   "share": 1.3,
+   "share": 1.1,
    "avg_copies": 4.0
   },
-  "OP18-043": {
-   "name": "Accelegator",
-   "decks": 2,
-   "copies": 8,
+  "ST37-014": {
+   "name": "Eyelashes",
+   "decks": 1,
+   "copies": 2,
    "winning_decks": 0,
-   "share": 2.6,
-   "avg_copies": 4.0
+   "share": 1.1,
+   "avg_copies": 2.0
   },
-  "OP18-009": {
-   "name": "Super Spot-Billed Duck Troops",
-   "decks": 2,
-   "copies": 6,
+  "EB04-024": {
+   "name": "Terracotta",
+   "decks": 1,
+   "copies": 1,
    "winning_decks": 0,
-   "share": 2.6,
-   "avg_copies": 3.0
+   "share": 1.1,
+   "avg_copies": 1.0
   },
-  "OP18-010": {
-   "name": "Tony Tony.Chopper",
-   "decks": 2,
-   "copies": 6,
+  "OP18-006": {
+   "name": "Koza",
+   "decks": 1,
+   "copies": 2,
    "winning_decks": 0,
-   "share": 2.6,
-   "avg_copies": 3.0
-  },
-  "EB02-001": {
-   "name": "Karoo",
-   "decks": 2,
-   "copies": 8,
-   "winning_decks": 0,
-   "share": 2.6,
-   "avg_copies": 4.0
+   "share": 1.1,
+   "avg_copies": 2.0
   },
   "EB03-024": {
    "name": "Nefeltari Vivi",
-   "decks": 2,
-   "copies": 8,
+   "decks": 1,
+   "copies": 4,
    "winning_decks": 0,
-   "share": 2.6,
+   "share": 1.1,
    "avg_copies": 4.0
   },
-  "OP18-003": {
-   "name": "Sea Cat",
-   "decks": 2,
-   "copies": 7,
+  "OP18-008": {
+   "name": "Chaka",
+   "decks": 1,
+   "copies": 4,
    "winning_decks": 0,
-   "share": 2.6,
-   "avg_copies": 3.5
+   "share": 1.1,
+   "avg_copies": 4.0
   },
   "OP18-013": {
    "name": "Pell",
-   "decks": 2,
-   "copies": 5,
+   "decks": 1,
+   "copies": 4,
    "winning_decks": 0,
-   "share": 2.6,
-   "avg_copies": 2.5
-  },
-  "OP18-025": {
-   "name": "Gonbe",
-   "decks": 3,
-   "copies": 12,
-   "winning_decks": 0,
-   "share": 3.8,
+   "share": 1.1,
    "avg_copies": 4.0
   },
-  "OP18-028": {
-   "name": "Chimney",
-   "decks": 3,
-   "copies": 12,
+  "ST37-015": {
+   "name": "You're the One Who's a Minnow!!!",
+   "decks": 1,
+   "copies": 3,
    "winning_decks": 0,
-   "share": 3.8,
-   "avg_copies": 4.0
-  },
-  "OP18-036": {
-   "name": "Monkey.D.Luffy",
-   "decks": 3,
-   "copies": 12,
-   "winning_decks": 0,
-   "share": 3.8,
-   "avg_copies": 4.0
-  },
-  "OP17-038": {
-   "name": "I Think He's Seen an Ugly Future...",
-   "decks": 2,
-   "copies": 5,
-   "winning_decks": 0,
-   "share": 2.6,
-   "avg_copies": 2.5
-  },
-  "OP18-039": {
-   "name": "Gum-Gum Giant Axe",
-   "decks": 3,
-   "copies": 12,
-   "winning_decks": 0,
-   "share": 3.8,
-   "avg_copies": 4.0
-  },
-  "OP16-039": {
-   "name": "Gum-Gum Twin Jet Pistol",
-   "decks": 3,
-   "copies": 9,
-   "winning_decks": 0,
-   "share": 3.8,
+   "share": 1.1,
    "avg_copies": 3.0
   },
-  "OP07-036": {
-   "name": "Demonic Aura Nine-Sword Style Asura Demon Nine Flash",
+  "ST37-017": {
+   "name": "I'm Gonna Defeat You!!!",
    "decks": 1,
    "copies": 1,
    "winning_decks": 0,
-   "share": 1.3,
+   "share": 1.1,
    "avg_copies": 1.0
-  },
-  "ST33-003": {
-   "name": "Smoker",
-   "decks": 1,
-   "copies": 1,
-   "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 1.0
-  },
-  "OP06-033": {
-   "name": "Vander Decken IX",
-   "decks": 1,
-   "copies": 4,
-   "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 4.0
-  },
-  "OP13-029": {
-   "name": "Jinbe",
-   "decks": 1,
-   "copies": 4,
-   "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 4.0
-  },
-  "OP12-063": {
-   "name": "Vinsmoke Reiju",
-   "decks": 1,
-   "copies": 3,
-   "winning_decks": 1,
-   "share": 1.3,
-   "avg_copies": 3.0
-  },
-  "OP18-024": {
-   "name": "Kokoro",
-   "decks": 1,
-   "copies": 4,
-   "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 4.0
-  },
-  "OP18-030": {
-   "name": "Nami",
-   "decks": 1,
-   "copies": 3,
-   "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 3.0
-  },
-  "OP18-037": {
-   "name": "Yokozuna",
-   "decks": 1,
-   "copies": 2,
-   "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 2.0
-  },
-  "OP16-035": {
-   "name": "Roronoa Zoro",
-   "decks": 1,
-   "copies": 1,
-   "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 1.0
-  },
-  "OP18-029": {
-   "name": "Tony Tony.Chopper",
-   "decks": 1,
-   "copies": 1,
-   "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 1.0
-  },
-  "OP14-005": {
-   "name": "Killer",
-   "decks": 1,
-   "copies": 4,
-   "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 4.0
-  },
-  "OP14-010": {
-   "name": "Basil Hawkins",
-   "decks": 1,
-   "copies": 4,
-   "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 4.0
-  },
-  "OP14-013": {
-   "name": "Monkey.D.Luffy",
-   "decks": 1,
-   "copies": 4,
-   "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 4.0
-  },
-  "OP15-009": {
-   "name": "Koby",
-   "decks": 1,
-   "copies": 4,
-   "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 4.0
-  },
-  "OP14-004": {
-   "name": "Cavendish",
-   "decks": 1,
-   "copies": 4,
-   "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 4.0
-  },
-  "OP14-011": {
-   "name": "Bartolomeo",
-   "decks": 1,
-   "copies": 3,
-   "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 3.0
-  },
-  "EB04-005": {
-   "name": "Trafalgar Law",
-   "decks": 1,
-   "copies": 4,
-   "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 4.0
-  },
-  "OP14-014": {
-   "name": "Eustass\"Captain\"Kid",
-   "decks": 1,
-   "copies": 4,
-   "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 4.0
-  },
-  "PRB02-003": {
-   "name": "Lucky.Roux",
-   "decks": 1,
-   "copies": 3,
-   "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 3.0
-  },
-  "EB05-001": {
-   "name": "Jewelry Bonney",
-   "decks": 1,
-   "copies": 4,
-   "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 4.0
-  },
-  "OP14-016": {
-   "name": "X.Drake",
-   "decks": 1,
-   "copies": 2,
-   "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 2.0
-  },
-  "OP14-015": {
-   "name": "Roronoa Zoro",
-   "decks": 1,
-   "copies": 3,
-   "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 3.0
-  },
-  "OP14-009": {
-   "name": "Trafalgar Law",
-   "decks": 1,
-   "copies": 3,
-   "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 3.0
-  },
-  "OP14-019": {
-   "name": "I Have a Plan to Take Down One of the Four Emperors!!",
-   "decks": 1,
-   "copies": 4,
-   "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 4.0
-  },
-  "ST31-004": {
-   "name": "Monkey.D.Luffy",
-   "decks": 3,
-   "copies": 4,
-   "winning_decks": 0,
-   "share": 3.8,
-   "avg_copies": 1.3
-  },
-  "OP09-077": {
-   "name": "Gum-Gum Lightning",
-   "decks": 4,
-   "copies": 5,
-   "winning_decks": 0,
-   "share": 5.1,
-   "avg_copies": 1.2
-  },
-  "OP18-108": {
-   "name": "Funkfreed",
-   "decks": 1,
-   "copies": 3,
-   "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 3.0
-  },
-  "OP17-095": {
-   "name": "Roronoa Zoro",
-   "decks": 6,
-   "copies": 20,
-   "winning_decks": 0,
-   "share": 7.7,
-   "avg_copies": 3.3
-  },
-  "EB04-048": {
-   "name": "Rob Lucci",
-   "decks": 1,
-   "copies": 4,
-   "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 4.0
-  },
-  "OP13-037": {
-   "name": "Roronoa Zoro",
-   "decks": 1,
-   "copies": 2,
-   "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 2.0
-  },
-  "OP12-030": {
-   "name": "Dracule Mihawk",
-   "decks": 1,
-   "copies": 2,
-   "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 2.0
   },
   "OP17-084": {
    "name": "Tony Tony.Chopper",
-   "decks": 3,
-   "copies": 8,
+   "decks": 7,
+   "copies": 15,
    "winning_decks": 0,
-   "share": 3.8,
-   "avg_copies": 2.7
-  },
-  "OP17-086": {
-   "name": "Nami",
-   "decks": 2,
-   "copies": 8,
-   "winning_decks": 0,
-   "share": 2.6,
-   "avg_copies": 4.0
+   "share": 7.4,
+   "avg_copies": 2.1
   },
   "OP17-080": {
    "name": "Usopp",
-   "decks": 3,
-   "copies": 12,
+   "decks": 7,
+   "copies": 28,
    "winning_decks": 0,
-   "share": 3.8,
-   "avg_copies": 4.0
-  },
-  "OP17-087": {
-   "name": "Nico Robin",
-   "decks": 3,
-   "copies": 12,
-   "winning_decks": 0,
-   "share": 3.8,
+   "share": 7.4,
    "avg_copies": 4.0
   },
   "OP17-082": {
    "name": "Sanji",
-   "decks": 3,
-   "copies": 11,
+   "decks": 6,
+   "copies": 24,
    "winning_decks": 0,
-   "share": 3.8,
-   "avg_copies": 3.7
+   "share": 6.4,
+   "avg_copies": 4.0
+  },
+  "OP17-087": {
+   "name": "Nico Robin",
+   "decks": 7,
+   "copies": 27,
+   "winning_decks": 0,
+   "share": 7.4,
+   "avg_copies": 3.9
   },
   "OP18-092": {
    "name": "Roronoa Zoro",
-   "decks": 3,
-   "copies": 11,
+   "decks": 7,
+   "copies": 21,
    "winning_decks": 0,
-   "share": 3.8,
-   "avg_copies": 3.7
-  },
-  "ST01-011": {
-   "name": "Brook",
-   "decks": 2,
-   "copies": 5,
-   "winning_decks": 0,
-   "share": 2.6,
-   "avg_copies": 2.5
-  },
-  "OP17-089": {
-   "name": "Jaguar.D.Saul",
-   "decks": 3,
-   "copies": 12,
-   "winning_decks": 0,
-   "share": 3.8,
-   "avg_copies": 4.0
-  },
-  "EB05-046": {
-   "name": "Yamato",
-   "decks": 3,
-   "copies": 7,
-   "winning_decks": 0,
-   "share": 3.8,
-   "avg_copies": 2.3
-  },
-  "OP15-088": {
-   "name": "Pirates Docking Six",
-   "decks": 3,
-   "copies": 11,
-   "winning_decks": 0,
-   "share": 3.8,
-   "avg_copies": 3.7
-  },
-  "OP17-119": {
-   "name": "Loki",
-   "decks": 3,
-   "copies": 7,
-   "winning_decks": 0,
-   "share": 3.8,
-   "avg_copies": 2.3
-  },
-  "OP17-093": {
-   "name": "Monkey.D.Luffy",
-   "decks": 3,
-   "copies": 9,
-   "winning_decks": 0,
-   "share": 3.8,
+   "share": 7.4,
    "avg_copies": 3.0
-  },
-  "OP17-098": {
-   "name": "Gum-Gum Kong Gun",
-   "decks": 1,
-   "copies": 2,
-   "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 2.0
-  },
-  "OP13-016": {
-   "name": "Monkey.D.Garp",
-   "decks": 1,
-   "copies": 4,
-   "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 4.0
-  },
-  "EB05-006": {
-   "name": "Miss Buckingham Stussy",
-   "decks": 2,
-   "copies": 6,
-   "winning_decks": 0,
-   "share": 2.6,
-   "avg_copies": 3.0
-  },
-  "OP16-015": {
-   "name": "Monkey.D.Luffy",
-   "decks": 1,
-   "copies": 4,
-   "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 4.0
-  },
-  "OP16-017": {
-   "name": "LittleOars Jr.",
-   "decks": 1,
-   "copies": 4,
-   "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 4.0
-  },
-  "OP16-118": {
-   "name": "Portgas.D.Ace",
-   "decks": 2,
-   "copies": 6,
-   "winning_decks": 0,
-   "share": 2.6,
-   "avg_copies": 3.0
-  },
-  "OP16-014": {
-   "name": "Marco",
-   "decks": 1,
-   "copies": 4,
-   "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 4.0
-  },
-  "OP16-011": {
-   "name": "Vista",
-   "decks": 1,
-   "copies": 2,
-   "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 2.0
-  },
-  "P-153": {
-   "name": "Portgas.D.Ace",
-   "decks": 1,
-   "copies": 2,
-   "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 2.0
-  },
-  "OP16-004": {
-   "name": "Curiel",
-   "decks": 1,
-   "copies": 4,
-   "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 4.0
-  },
-  "OP17-006": {
-   "name": "Kingdew",
-   "decks": 1,
-   "copies": 4,
-   "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 4.0
-  },
-  "OP16-003": {
-   "name": "Edward.Newgate",
-   "decks": 1,
-   "copies": 3,
-   "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 3.0
-  },
-  "OP17-005": {
-   "name": "Edward.Newgate",
-   "decks": 2,
-   "copies": 8,
-   "winning_decks": 0,
-   "share": 2.6,
-   "avg_copies": 4.0
-  },
-  "OP16-020": {
-   "name": "If You're Coming with Me... Kiss Your Lives Goodbye!!",
-   "decks": 1,
-   "copies": 2,
-   "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 2.0
-  },
-  "OP16-021": {
-   "name": "Moby Dick",
-   "decks": 2,
-   "copies": 8,
-   "winning_decks": 0,
-   "share": 2.6,
-   "avg_copies": 4.0
-  },
-  "OP13-089": {
-   "name": "St. Topman Warcury",
-   "decks": 1,
-   "copies": 1,
-   "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 1.0
-  },
-  "ST34-004": {
-   "name": "Charlotte Linlin",
-   "decks": 1,
-   "copies": 3,
-   "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 3.0
-  },
-  "OP13-043": {
-   "name": "Otama",
-   "decks": 2,
-   "copies": 8,
-   "winning_decks": 0,
-   "share": 2.6,
-   "avg_copies": 4.0
-  },
-  "OP07-064": {
-   "name": "Sanji",
-   "decks": 3,
-   "copies": 7,
-   "winning_decks": 0,
-   "share": 3.8,
-   "avg_copies": 2.3
-  },
-  "OP06-119": {
-   "name": "Sanji",
-   "decks": 2,
-   "copies": 8,
-   "winning_decks": 0,
-   "share": 2.6,
-   "avg_copies": 4.0
-  },
-  "OP18-046": {
-   "name": "Mr.0 & Ms. All Sunday",
-   "decks": 4,
-   "copies": 15,
-   "winning_decks": 0,
-   "share": 5.1,
-   "avg_copies": 3.8
-  },
-  "OP17-065": {
-   "name": "Queen",
-   "decks": 2,
-   "copies": 4,
-   "winning_decks": 0,
-   "share": 2.6,
-   "avg_copies": 2.0
-  },
-  "OP11-080": {
-   "name": "Gear Two",
-   "decks": 2,
-   "copies": 8,
-   "winning_decks": 0,
-   "share": 2.6,
-   "avg_copies": 4.0
-  },
-  "OP08-076": {
-   "name": "It's to Die For...",
-   "decks": 2,
-   "copies": 4,
-   "winning_decks": 0,
-   "share": 2.6,
-   "avg_copies": 2.0
   },
   "OP17-081": {
    "name": "Gerd",
-   "decks": 1,
-   "copies": 2,
+   "decks": 4,
+   "copies": 7,
    "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 2.0
+   "share": 4.3,
+   "avg_copies": 1.8
   },
-  "OP17-083": {
-   "name": "Jinbe",
-   "decks": 2,
-   "copies": 4,
+  "OP17-089": {
+   "name": "Jaguar.D.Saul",
+   "decks": 7,
+   "copies": 28,
    "winning_decks": 0,
-   "share": 2.6,
-   "avg_copies": 2.0
-  },
-  "EB05-009": {
-   "name": "Fight and Die with Me!!!",
-   "decks": 1,
-   "copies": 4,
-   "winning_decks": 0,
-   "share": 1.3,
+   "share": 7.4,
    "avg_copies": 4.0
   },
-  "OP17-096": {
-   "name": "I'm Luffy!! The Man Who Will Be King of the Pirates!!",
-   "decks": 1,
-   "copies": 2,
+  "EB05-047": {
+   "name": "Ripley",
+   "decks": 7,
+   "copies": 28,
    "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 2.0
-  },
-  "OP17-113": {
-   "name": "Streusen",
-   "decks": 1,
-   "copies": 4,
-   "winning_decks": 0,
-   "share": 1.3,
+   "share": 7.4,
    "avg_copies": 4.0
   },
-  "PRB02-016": {
-   "name": "Otama",
-   "decks": 1,
-   "copies": 2,
+  "OP15-088": {
+   "name": "Pirates Docking Six",
+   "decks": 6,
+   "copies": 15,
    "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 2.0
+   "share": 6.4,
+   "avg_copies": 2.5
   },
-  "OP08-105": {
-   "name": "Jewelry Bonney",
-   "decks": 1,
-   "copies": 4,
+  "OP17-119": {
+   "name": "Loki",
+   "decks": 7,
+   "copies": 20,
    "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 4.0
+   "share": 7.4,
+   "avg_copies": 2.9
   },
-  "OP17-107": {
-   "name": "Charlotte Daifuku",
-   "decks": 1,
-   "copies": 4,
+  "OP17-093": {
+   "name": "Monkey.D.Luffy",
+   "decks": 7,
+   "copies": 22,
    "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 4.0
+   "share": 7.4,
+   "avg_copies": 3.1
   },
-  "OP17-102": {
-   "name": "Charlotte Oven",
-   "decks": 1,
-   "copies": 4,
-   "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 4.0
+  "EB05-034": {
+   "name": "Sugar",
+   "decks": 3,
+   "copies": 3,
+   "winning_decks": 1,
+   "share": 3.2,
+   "avg_copies": 1.0
   },
-  "OP17-106": {
-   "name": "Charlotte Smoothie",
-   "decks": 1,
-   "copies": 4,
-   "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 4.0
-  },
-  "EB03-059": {
-   "name": "S-Snake",
-   "decks": 1,
-   "copies": 4,
-   "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 4.0
-  },
-  "OP09-107": {
-   "name": "Nico Robin",
+  "OP16-065": {
+   "name": "Sakazuki",
    "decks": 1,
    "copies": 1,
    "winning_decks": 0,
-   "share": 1.3,
+   "share": 1.1,
    "avg_copies": 1.0
   },
-  "OP13-108": {
-   "name": "Jewelry Bonney",
-   "decks": 1,
-   "copies": 3,
-   "winning_decks": 0,
-   "share": 1.3,
+  "OP18-053": {
+   "name": "Mr.7 & Miss.Father'sDay",
+   "decks": 2,
+   "copies": 6,
+   "winning_decks": 1,
+   "share": 2.1,
    "avg_copies": 3.0
   },
-  "EB05-012": {
-   "name": "Camie",
+  "OP17-023": {
+   "name": "Nami",
    "decks": 1,
-   "copies": 3,
+   "copies": 4,
    "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 3.0
+   "share": 1.1,
+   "avg_copies": 4.0
   },
-  "OP14-108": {
-   "name": "Silvers Rayleigh",
+  "OP18-036": {
+   "name": "Monkey.D.Luffy",
+   "decks": 1,
+   "copies": 4,
+   "winning_decks": 0,
+   "share": 1.1,
+   "avg_copies": 4.0
+  },
+  "OP18-118": {
+   "name": "Monkey.D.Luffy",
+   "decks": 4,
+   "copies": 14,
+   "winning_decks": 0,
+   "share": 4.3,
+   "avg_copies": 3.5
+  },
+  "OP17-038": {
+   "name": "I Think He's Seen an Ugly Future...",
+   "decks": 1,
+   "copies": 4,
+   "winning_decks": 0,
+   "share": 1.1,
+   "avg_copies": 4.0
+  },
+  "OP16-039": {
+   "name": "Gum-Gum Twin Jet Pistol",
+   "decks": 1,
+   "copies": 4,
+   "winning_decks": 0,
+   "share": 1.1,
+   "avg_copies": 4.0
+  },
+  "OP18-039": {
+   "name": "Gum-Gum Giant Axe",
+   "decks": 1,
+   "copies": 4,
+   "winning_decks": 0,
+   "share": 1.1,
+   "avg_copies": 4.0
+  },
+  "OP14-037": {
+   "name": "For Fun",
    "decks": 1,
    "copies": 2,
    "winning_decks": 0,
-   "share": 1.3,
+   "share": 1.1,
    "avg_copies": 2.0
+  },
+  "OP08-036": {
+   "name": "Electrical Luna",
+   "decks": 2,
+   "copies": 5,
+   "winning_decks": 0,
+   "share": 2.1,
+   "avg_copies": 2.5
   },
   "ST30-004": {
    "name": "Emporio.Ivankov",
    "decks": 1,
-   "copies": 4,
+   "copies": 3,
    "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 4.0
-  },
-  "OP17-004": {
-   "name": "Inuarashi & Nekomamushi",
-   "decks": 1,
-   "copies": 2,
-   "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 2.0
+   "share": 1.1,
+   "avg_copies": 3.0
   },
   "EB05-004": {
    "name": "Baby 5",
    "decks": 1,
    "copies": 4,
    "winning_decks": 0,
-   "share": 1.3,
+   "share": 1.1,
    "avg_copies": 4.0
   },
   "OP17-003": {
    "name": "Izo",
    "decks": 1,
-   "copies": 3,
+   "copies": 2,
    "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 3.0
+   "share": 1.1,
+   "avg_copies": 2.0
+  },
+  "OP16-118": {
+   "name": "Portgas.D.Ace",
+   "decks": 1,
+   "copies": 4,
+   "winning_decks": 0,
+   "share": 1.1,
+   "avg_copies": 4.0
   },
   "ST30-005": {
    "name": "Jozu",
    "decks": 1,
    "copies": 4,
    "winning_decks": 0,
-   "share": 1.3,
+   "share": 1.1,
    "avg_copies": 4.0
   },
   "OP17-015": {
    "name": "Marco",
    "decks": 1,
-   "copies": 2,
+   "copies": 3,
    "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 2.0
+   "share": 1.1,
+   "avg_copies": 3.0
   },
   "OP17-008": {
    "name": "Jozu",
    "decks": 1,
    "copies": 4,
    "winning_decks": 0,
-   "share": 1.3,
+   "share": 1.1,
    "avg_copies": 4.0
+  },
+  "OP09-118": {
+   "name": "Gol.D.Roger",
+   "decks": 2,
+   "copies": 4,
+   "winning_decks": 0,
+   "share": 2.1,
+   "avg_copies": 2.0
   },
   "OP12-018": {
    "name": "Color of the Supreme King Haki",
-   "decks": 1,
-   "copies": 2,
+   "decks": 2,
+   "copies": 6,
    "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 2.0
+   "share": 2.1,
+   "avg_copies": 3.0
   },
   "OP17-019": {
    "name": "I Don't Have Time to Chat with Snot-Nosed Brats",
    "decks": 1,
    "copies": 4,
    "winning_decks": 0,
-   "share": 1.3,
+   "share": 1.1,
    "avg_copies": 4.0
   },
-  "OP06-017": {
-   "name": "Meteor-Strike of Love",
+  "OP16-021": {
+   "name": "Moby Dick",
+   "decks": 2,
+   "copies": 7,
+   "winning_decks": 0,
+   "share": 2.1,
+   "avg_copies": 3.5
+  },
+  "ST34-004": {
+   "name": "Charlotte Linlin",
+   "decks": 1,
+   "copies": 1,
+   "winning_decks": 0,
+   "share": 1.1,
+   "avg_copies": 1.0
+  },
+  "OP08-067": {
+   "name": "Charlotte Pudding",
+   "decks": 2,
+   "copies": 8,
+   "winning_decks": 0,
+   "share": 2.1,
+   "avg_copies": 4.0
+  },
+  "OP05-074": {
+   "name": "Eustass\"Captain\"Kid",
+   "decks": 1,
+   "copies": 3,
+   "winning_decks": 0,
+   "share": 1.1,
+   "avg_copies": 3.0
+  },
+  "OP09-065": {
+   "name": "Sanji",
    "decks": 1,
    "copies": 2,
    "winning_decks": 0,
-   "share": 1.3,
+   "share": 1.1,
    "avg_copies": 2.0
   },
-  "OP14-102": {
-   "name": "Kumacy",
+  "OP01-055": {
+   "name": "You Can Be My Samurai!!",
+   "decks": 1,
+   "copies": 3,
+   "winning_decks": 0,
+   "share": 1.1,
+   "avg_copies": 3.0
+  },
+  "OP18-110": {
+   "name": "Blueno",
+   "decks": 3,
+   "copies": 9,
+   "winning_decks": 0,
+   "share": 3.2,
+   "avg_copies": 3.0
+  },
+  "OP18-101": {
+   "name": "Kumadori",
+   "decks": 2,
+   "copies": 4,
+   "winning_decks": 0,
+   "share": 2.1,
+   "avg_copies": 2.0
+  },
+  "OP18-109": {
+   "name": "Fukurou",
+   "decks": 3,
+   "copies": 10,
+   "winning_decks": 0,
+   "share": 3.2,
+   "avg_copies": 3.3
+  },
+  "P-100": {
+   "name": "Marshall.D.Teach",
+   "decks": 1,
+   "copies": 2,
+   "winning_decks": 0,
+   "share": 1.1,
+   "avg_copies": 2.0
+  },
+  "OP09-097": {
+   "name": "Black Vortex",
+   "decks": 2,
+   "copies": 4,
+   "winning_decks": 0,
+   "share": 2.1,
+   "avg_copies": 2.0
+  },
+  "OP16-116": {
+   "name": "Zehahahahaha!",
+   "decks": 2,
+   "copies": 4,
+   "winning_decks": 0,
+   "share": 2.1,
+   "avg_copies": 2.0
+  },
+  "OP13-065": {
+   "name": "Shanks",
    "decks": 1,
    "copies": 4,
    "winning_decks": 0,
-   "share": 1.3,
+   "share": 1.1,
+   "avg_copies": 4.0
+  },
+  "OP13-072": {
+   "name": "Buggy",
+   "decks": 1,
+   "copies": 4,
+   "winning_decks": 0,
+   "share": 1.1,
+   "avg_copies": 4.0
+  },
+  "OP13-068": {
+   "name": "Douglas Bullet",
+   "decks": 1,
+   "copies": 4,
+   "winning_decks": 0,
+   "share": 1.1,
+   "avg_copies": 4.0
+  },
+  "OP13-071": {
+   "name": "Nekomamushi",
+   "decks": 1,
+   "copies": 4,
+   "winning_decks": 0,
+   "share": 1.1,
+   "avg_copies": 4.0
+  },
+  "OP13-063": {
+   "name": "Kouzuki Oden",
+   "decks": 1,
+   "copies": 1,
+   "winning_decks": 0,
+   "share": 1.1,
+   "avg_copies": 1.0
+  },
+  "OP13-067": {
+   "name": "Scopper Gaban",
+   "decks": 1,
+   "copies": 3,
+   "winning_decks": 0,
+   "share": 1.1,
+   "avg_copies": 3.0
+  },
+  "OP13-066": {
+   "name": "Silvers Rayleigh",
+   "decks": 1,
+   "copies": 3,
+   "winning_decks": 0,
+   "share": 1.1,
+   "avg_copies": 3.0
+  },
+  "OP13-064": {
+   "name": "Gol.D.Roger",
+   "decks": 1,
+   "copies": 4,
+   "winning_decks": 0,
+   "share": 1.1,
+   "avg_copies": 4.0
+  },
+  "OP13-076": {
+   "name": "Divine Departure",
+   "decks": 2,
+   "copies": 3,
+   "winning_decks": 0,
+   "share": 2.1,
+   "avg_copies": 1.5
+  },
+  "OP13-075": {
+   "name": "Guess We'll Have Another Scrap. You Can Only Risk Death While You're Still Alive!!",
+   "decks": 1,
+   "copies": 4,
+   "winning_decks": 0,
+   "share": 1.1,
+   "avg_copies": 4.0
+  },
+  "OP18-026": {
+   "name": "Sanji",
+   "decks": 1,
+   "copies": 4,
+   "winning_decks": 0,
+   "share": 1.1,
+   "avg_copies": 4.0
+  },
+  "OP14-031": {
+   "name": "Nami",
+   "decks": 1,
+   "copies": 3,
+   "winning_decks": 0,
+   "share": 1.1,
+   "avg_copies": 3.0
+  },
+  "OP13-027": {
+   "name": "Sanji",
+   "decks": 1,
+   "copies": 4,
+   "winning_decks": 0,
+   "share": 1.1,
+   "avg_copies": 4.0
+  },
+  "OP05-038": {
+   "name": "Charlestone",
+   "decks": 1,
+   "copies": 4,
+   "winning_decks": 0,
+   "share": 1.1,
+   "avg_copies": 4.0
+  },
+  "OP18-070": {
+   "name": "Tom",
+   "decks": 1,
+   "copies": 2,
+   "winning_decks": 0,
+   "share": 1.1,
+   "avg_copies": 2.0
+  },
+  "OP17-086": {
+   "name": "Nami",
+   "decks": 2,
+   "copies": 4,
+   "winning_decks": 0,
+   "share": 2.1,
+   "avg_copies": 2.0
+  },
+  "OP17-083": {
+   "name": "Jinbe",
+   "decks": 6,
+   "copies": 9,
+   "winning_decks": 0,
+   "share": 6.4,
+   "avg_copies": 1.5
+  },
+  "EB05-009": {
+   "name": "Fight and Die with Me!!!",
+   "decks": 5,
+   "copies": 20,
+   "winning_decks": 0,
+   "share": 5.3,
+   "avg_copies": 4.0
+  },
+  "ST01-011": {
+   "name": "Brook",
+   "decks": 4,
+   "copies": 8,
+   "winning_decks": 0,
+   "share": 4.3,
+   "avg_copies": 2.0
+  },
+  "OP18-087": {
+   "name": "Stansen",
+   "decks": 1,
+   "copies": 4,
+   "winning_decks": 0,
+   "share": 1.1,
+   "avg_copies": 4.0
+  },
+  "OP18-091": {
+   "name": "Brogy",
+   "decks": 1,
+   "copies": 2,
+   "winning_decks": 0,
+   "share": 1.1,
+   "avg_copies": 2.0
+  },
+  "OP12-119": {
+   "name": "Bartholomew Kuma",
+   "decks": 2,
+   "copies": 4,
+   "winning_decks": 0,
+   "share": 2.1,
+   "avg_copies": 2.0
+  },
+  "OP15-092": {
+   "name": "Monkey.D.Luffy",
+   "decks": 1,
+   "copies": 2,
+   "winning_decks": 0,
+   "share": 1.1,
+   "avg_copies": 2.0
+  },
+  "OP17-098": {
+   "name": "Gum-Gum Kong Gun",
+   "decks": 1,
+   "copies": 2,
+   "winning_decks": 0,
+   "share": 1.1,
+   "avg_copies": 2.0
+  },
+  "OP14-103": {
+   "name": "Gloriosa (Grandma Nyon)",
+   "decks": 1,
+   "copies": 4,
+   "winning_decks": 0,
+   "share": 1.1,
+   "avg_copies": 4.0
+  },
+  "OP06-106": {
+   "name": "Kouzuki Hiyori",
+   "decks": 1,
+   "copies": 2,
+   "winning_decks": 0,
+   "share": 1.1,
+   "avg_copies": 2.0
+  },
+  "OP11-054": {
+   "name": "Nami",
+   "decks": 1,
+   "copies": 2,
+   "winning_decks": 0,
+   "share": 1.1,
+   "avg_copies": 2.0
+  },
+  "OP06-115": {
+   "name": "You're the One Who Should Disappear.",
+   "decks": 1,
+   "copies": 2,
+   "winning_decks": 0,
+   "share": 1.1,
+   "avg_copies": 2.0
+  },
+  "OP14-015": {
+   "name": "Roronoa Zoro",
+   "decks": 1,
+   "copies": 1,
+   "winning_decks": 0,
+   "share": 1.1,
+   "avg_copies": 1.0
+  },
+  "OP12-102": {
+   "name": "Shirahoshi",
+   "decks": 1,
+   "copies": 3,
+   "winning_decks": 0,
+   "share": 1.1,
+   "avg_copies": 3.0
+  },
+  "ST29-009": {
+   "name": "Nico Robin",
+   "decks": 1,
+   "copies": 4,
+   "winning_decks": 0,
+   "share": 1.1,
    "avg_copies": 4.0
   },
   "OP14-110": {
    "name": "Dr. Hogback",
    "decks": 1,
-   "copies": 4,
+   "copies": 3,
    "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 4.0
+   "share": 1.1,
+   "avg_copies": 3.0
   },
   "OP14-111": {
    "name": "Perona",
    "decks": 1,
-   "copies": 4,
+   "copies": 3,
    "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 4.0
+   "share": 1.1,
+   "avg_copies": 3.0
   },
   "EB03-053": {
    "name": "Nami",
    "decks": 1,
-   "copies": 4,
+   "copies": 3,
    "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 4.0
+   "share": 1.1,
+   "avg_copies": 3.0
   },
-  "EB03-055": {
-   "name": "Nico Robin",
-   "decks": 1,
-   "copies": 4,
-   "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 4.0
-  },
-  "OP13-042": {
-   "name": "Edward.Newgate",
+  "OP07-113": {
+   "name": "Roronoa Zoro",
    "decks": 1,
    "copies": 2,
    "winning_decks": 0,
-   "share": 1.3,
+   "share": 1.1,
    "avg_copies": 2.0
   },
-  "OP09-069": {
-   "name": "Trafalgar Law",
+  "PRB02-017": {
+   "name": "Boa Hancock",
+   "decks": 1,
+   "copies": 2,
+   "winning_decks": 0,
+   "share": 1.1,
+   "avg_copies": 2.0
+  },
+  "OP17-106": {
+   "name": "Charlotte Smoothie",
+   "decks": 1,
+   "copies": 2,
+   "winning_decks": 0,
+   "share": 1.1,
+   "avg_copies": 2.0
+  },
+  "ST29-005": {
+   "name": "Jinbe",
+   "decks": 1,
+   "copies": 4,
+   "winning_decks": 0,
+   "share": 1.1,
+   "avg_copies": 4.0
+  },
+  "EB03-059": {
+   "name": "S-Snake",
    "decks": 1,
    "copies": 3,
    "winning_decks": 0,
-   "share": 1.3,
+   "share": 1.1,
    "avg_copies": 3.0
   },
-  "OP12-108": {
-   "name": "Donquixote Rosinante",
+  "OP13-108": {
+   "name": "Jewelry Bonney",
    "decks": 1,
-   "copies": 4,
+   "copies": 2,
    "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 4.0
+   "share": 1.1,
+   "avg_copies": 2.0
   },
-  "OP16-064": {
-   "name": "Koby",
+  "ST29-016": {
+   "name": "Kizaru!! Compared to Two Years Ago We're a Hundred Times Stronger Now!!",
    "decks": 1,
-   "copies": 4,
+   "copies": 2,
    "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 4.0
+   "share": 1.1,
+   "avg_copies": 2.0
   },
-  "P-088": {
-   "name": "Trafalgar Law",
-   "decks": 1,
-   "copies": 4,
-   "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 4.0
-  },
-  "P-093": {
-   "name": "Trafalgar Law",
-   "decks": 1,
-   "copies": 4,
-   "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 4.0
-  },
-  "OP16-068": {
-   "name": "Trafalgar Law",
+  "EB04-059": {
+   "name": "Black Rope Dragon Twister",
    "decks": 1,
    "copies": 1,
    "winning_decks": 0,
-   "share": 1.3,
+   "share": 1.1,
    "avg_copies": 1.0
-  },
-  "EB04-038": {
-   "name": "Rosinante & Law",
-   "decks": 1,
-   "copies": 4,
-   "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 4.0
-  },
-  "OP16-065": {
-   "name": "Sakazuki",
-   "decks": 1,
-   "copies": 4,
-   "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 4.0
-  },
-  "EB05-040": {
-   "name": "You Need Me, Don't You?!!\u2661",
-   "decks": 1,
-   "copies": 4,
-   "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 4.0
-  },
-  "OP12-115": {
-   "name": "I Love You!!",
-   "decks": 1,
-   "copies": 4,
-   "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 4.0
-  },
-  "OP16-078": {
-   "name": "Marineford",
-   "decks": 1,
-   "copies": 4,
-   "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 4.0
-  },
-  "OP15-052": {
-   "name": "Leo",
-   "decks": 1,
-   "copies": 1,
-   "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 1.0
-  },
-  "OP18-054": {
-   "name": "Mr.8 & Ms. Monday",
-   "decks": 1,
-   "copies": 4,
-   "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 4.0
   },
   "OP16-054": {
    "name": "Mr.1(Daz.Bonez)",
    "decks": 1,
    "copies": 3,
    "winning_decks": 0,
-   "share": 1.3,
+   "share": 1.1,
    "avg_copies": 3.0
   },
   "OP16-055": {
@@ -2385,7 +2529,7 @@
    "decks": 1,
    "copies": 2,
    "winning_decks": 0,
-   "share": 1.3,
+   "share": 1.1,
    "avg_copies": 2.0
   },
   "OP16-045": {
@@ -2393,111 +2537,159 @@
    "decks": 1,
    "copies": 4,
    "winning_decks": 0,
-   "share": 1.3,
+   "share": 1.1,
    "avg_copies": 4.0
   },
-  "OP18-049": {
-   "name": "Mr.2.Bon.Kurei(Bentham)",
+  "ST38-005": {
+   "name": "Miss Doublefinger(Zala)",
    "decks": 1,
-   "copies": 4,
+   "copies": 2,
    "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 4.0
-  },
-  "OP18-050": {
-   "name": "Mr.3 & Miss.Goldenweek",
-   "decks": 1,
-   "copies": 4,
-   "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 4.0
+   "share": 1.1,
+   "avg_copies": 2.0
   },
   "OP18-052": {
    "name": "Mr.5 & Miss.Valentine",
    "decks": 1,
    "copies": 4,
    "winning_decks": 0,
-   "share": 1.3,
+   "share": 1.1,
    "avg_copies": 4.0
+  },
+  "OP18-049": {
+   "name": "Mr.2.Bon.Kurei(Bentham)",
+   "decks": 1,
+   "copies": 2,
+   "winning_decks": 0,
+   "share": 1.1,
+   "avg_copies": 2.0
+  },
+  "ST38-003": {
+   "name": "Ms. All Sunday",
+   "decks": 1,
+   "copies": 2,
+   "winning_decks": 0,
+   "share": 1.1,
+   "avg_copies": 2.0
   },
   "OP18-048": {
    "name": "Mr.1 & Miss Doublefinger",
    "decks": 1,
-   "copies": 4,
+   "copies": 3,
    "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 4.0
+   "share": 1.1,
+   "avg_copies": 3.0
   },
-  "OP06-118": {
-   "name": "Roronoa Zoro",
+  "OP07-056": {
+   "name": "Slave Arrow",
+   "decks": 1,
+   "copies": 2,
+   "winning_decks": 0,
+   "share": 1.1,
+   "avg_copies": 2.0
+  },
+  "OP12-063": {
+   "name": "Vinsmoke Reiju",
+   "decks": 1,
+   "copies": 2,
+   "winning_decks": 0,
+   "share": 1.1,
+   "avg_copies": 2.0
+  },
+  "OP14-084": {
+   "name": "Ms. All Sunday",
    "decks": 1,
    "copies": 1,
    "winning_decks": 0,
-   "share": 1.3,
+   "share": 1.1,
    "avg_copies": 1.0
   },
-  "OP13-096": {
-   "name": "The Five Elders Are at Your Service!!!",
+  "OP18-107": {
+   "name": "Nero",
    "decks": 1,
-   "copies": 4,
+   "copies": 3,
    "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 4.0
+   "share": 1.1,
+   "avg_copies": 3.0
   },
-  "OP18-002": {
-   "name": "Igaram",
-   "decks": 1,
-   "copies": 4,
-   "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 4.0
-  },
-  "EB04-024": {
-   "name": "Terracotta",
+  "OP18-115": {
+   "name": "Ten Finger Pistol",
    "decks": 1,
    "copies": 2,
    "winning_decks": 0,
-   "share": 1.3,
+   "share": 1.1,
    "avg_copies": 2.0
   },
-  "OP18-008": {
-   "name": "Chaka",
-   "decks": 1,
-   "copies": 2,
-   "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 2.0
-  },
-  "OP13-061": {
-   "name": "Inuarashi",
-   "decks": 1,
-   "copies": 2,
-   "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 2.0
-  },
-  "OP05-073": {
-   "name": "Miss Doublefinger(Zala)",
-   "decks": 1,
-   "copies": 1,
-   "winning_decks": 0,
-   "share": 1.3,
-   "avg_copies": 1.0
-  },
-  "OP15-069": {
-   "name": "Nola",
+  "OP13-016": {
+   "name": "Monkey.D.Garp",
    "decks": 1,
    "copies": 4,
    "winning_decks": 0,
-   "share": 1.3,
+   "share": 1.1,
    "avg_copies": 4.0
   },
-  "EB02-035": {
-   "name": "Sanji & Pudding",
+  "OP13-043": {
+   "name": "Otama",
    "decks": 1,
    "copies": 4,
    "winning_decks": 0,
-   "share": 1.3,
+   "share": 1.1,
+   "avg_copies": 4.0
+  },
+  "ST30-007": {
+   "name": "Portgas.D.Ace",
+   "decks": 1,
+   "copies": 2,
+   "winning_decks": 0,
+   "share": 1.1,
+   "avg_copies": 2.0
+  },
+  "OP13-054": {
+   "name": "Yamato",
+   "decks": 1,
+   "copies": 4,
+   "winning_decks": 0,
+   "share": 1.1,
+   "avg_copies": 4.0
+  },
+  "OP08-047": {
+   "name": "Jozu",
+   "decks": 1,
+   "copies": 4,
+   "winning_decks": 0,
+   "share": 1.1,
+   "avg_copies": 4.0
+  },
+  "ST23-001": {
+   "name": "Uta",
+   "decks": 1,
+   "copies": 4,
+   "winning_decks": 0,
+   "share": 1.1,
+   "avg_copies": 4.0
+  },
+  "OP13-046": {
+   "name": "Vista",
+   "decks": 1,
+   "copies": 2,
+   "winning_decks": 0,
+   "share": 1.1,
+   "avg_copies": 2.0
+  },
+  "OP13-042": {
+   "name": "Edward.Newgate",
+   "decks": 1,
+   "copies": 4,
+   "winning_decks": 0,
+   "share": 1.1,
+   "avg_copies": 4.0
+  },
+  "ST22-015": {
+   "name": "I Am Whitebeard!!",
+   "decks": 1,
+   "copies": 4,
+   "winning_decks": 0,
+   "share": 1.1,
    "avg_copies": 4.0
   }
  },
@@ -2505,76 +2697,76 @@
   [
    "OP17-039",
    "Rocks.D.Xebec",
-   13
+   12
   ],
   [
    "OP09-042",
    "Buggy",
-   10
+   12
   ],
   [
-   "OP15-058",
-   "Enel",
-   7
-  ],
-  [
-   "ST10-002",
-   "Monkey.D.Luffy",
-   7
+   "ST38-001",
+   "Mr.0(Crocodile)",
+   11
   ],
   [
    "OP18-021",
    "Franky",
-   5
-  ],
-  [
-   "EB05-010",
-   "Nico Robin",
-   5
+   9
   ],
   [
    "OP18-060",
    "Saint Gunko",
-   4
-  ],
-  [
-   "OP13-001",
-   "Monkey.D.Luffy",
-   4
-  ],
-  [
-   "OP18-022",
-   "Monkey.D.Luffy",
-   3
-  ],
-  [
-   "OP13-004",
-   "Sabo",
-   3
-  ],
-  [
-   "ST30-001",
-   "Luffy & Ace",
-   2
+   6
   ],
   [
    "OP18-079",
    "Spandam",
-   2
+   6
   ],
   [
-   "OP18-001",
-   "Karoo",
-   2
+   "OP13-004",
+   "Sabo",
+   6
   ],
   [
-   "OP11-040",
+   "ST30-001",
+   "Luffy & Ace",
+   5
+  ],
+  [
+   "ST10-002",
    "Monkey.D.Luffy",
+   4
+  ],
+  [
+   "OP14-001",
+   "Trafalgar Law",
+   4
+  ],
+  [
+   "EB05-010",
+   "Nico Robin",
+   4
+  ],
+  [
+   "OP15-058",
+   "Enel",
    2
   ],
   [
    "OP14-041",
    "Boa Hancock",
+   2
+  ],
+  [
+   "OP13-079",
+   "Imu",
+   1
+  ],
+  [
+   "OP09-081",
+   "Marshall.D.Teach",
    1
   ]
  ]
